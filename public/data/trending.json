@@ -1,69 +1,181 @@
 {
   "daily": [
     {
+      "name": "mattpocock/skills",
+      "link": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "totalStars": "339299",
+      "totalForks": "28639",
+      "growth": "+339299",
+      "growthValue": 339299,
+      "rank": 1
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "link": "https://github.com/TauricResearch/TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "totalStars": "124930",
+      "totalForks": "23868",
+      "growth": "+124930",
+      "growthValue": 124930,
+      "rank": 2
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "link": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "totalStars": "90953",
+      "totalForks": "39485",
+      "growth": "+90953",
+      "growthValue": 90953,
+      "rank": 3
+    },
+    {
+      "name": "Infisical/infisical",
+      "link": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "totalStars": "31225",
+      "totalForks": "2533",
+      "growth": "+31225",
+      "growthValue": 31225,
+      "rank": 4
+    },
+    {
+      "name": "Universidade-Livre/ciencia-da-computacao",
+      "link": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": "",
+      "totalStars": "21258",
+      "totalForks": "1712",
+      "growth": "+21258",
+      "growthValue": 21258,
+      "rank": 5
+    },
+    {
+      "name": "andrewyng/openworker",
+      "link": "https://github.com/andrewyng/openworker",
+      "description": "",
+      "language": "Python",
+      "totalStars": "20303",
+      "totalForks": "2917",
+      "growth": "+20303",
+      "growthValue": 20303,
+      "rank": 6
+    },
+    {
+      "name": "thesysdev/openui",
+      "link": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "totalStars": "16970",
+      "totalForks": "1161",
+      "growth": "+16970",
+      "growthValue": 16970,
+      "rank": 7
+    },
+    {
+      "name": "ravindu644/Droidspaces-OSS",
+      "link": "https://github.com/ravindu644/Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "totalStars": "2990",
+      "totalForks": "322",
+      "growth": "+2990",
+      "growthValue": 2990,
+      "rank": 8
+    },
+    {
+      "name": "cursor/plugins",
+      "link": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "totalStars": "21595",
+      "totalForks": "2594",
+      "growth": "+359",
+      "growthValue": 359,
+      "rank": 9
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "totalStars": "60524",
+      "totalForks": "4865",
+      "growth": "+235",
+      "growthValue": 235,
+      "rank": 10
+    }
+  ],
+  "weekly": [
+    {
+      "name": "stablyai/orca",
+      "link": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "totalStars": "156142",
+      "totalForks": "10034",
+      "growth": "+156142",
+      "growthValue": 156142,
+      "rank": 1
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "link": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "",
+      "totalStars": "132824",
+      "totalForks": "14596",
+      "growth": "+132824",
+      "growthValue": 132824,
+      "rank": 2
+    },
+    {
+      "name": "p-e-w/heretic",
+      "link": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "totalStars": "45432",
+      "totalForks": "8533",
+      "growth": "+45432",
+      "growthValue": 45432,
+      "rank": 3
+    },
+    {
+      "name": "yc-software/qm",
+      "link": "https://github.com/yc-software/qm",
+      "description": "Multiplayer agent harness for teams",
+      "language": "TypeScript",
+      "totalStars": "16243",
+      "totalForks": "2019",
+      "growth": "+16243",
+      "growthValue": 16243,
+      "rank": 4
+    },
+    {
       "name": "elementalsouls/Claude-BugHunter",
       "link": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "totalStars": "34854",
-      "totalForks": "3413",
-      "growth": "+1076",
-      "growthValue": 1076,
-      "rank": 1
-    },
-    {
-      "name": "firecrawl/firecrawl",
-      "link": "https://github.com/firecrawl/firecrawl",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "language": "TypeScript",
-      "totalStars": "216537",
-      "totalForks": "11572",
-      "growth": "+718",
-      "growthValue": 718,
-      "rank": 2
-    },
-    {
-      "name": "obra/superpowers",
-      "link": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "totalStars": "332493",
-      "totalForks": "29771",
-      "growth": "+661",
-      "growthValue": 661,
-      "rank": 3
+      "totalStars": "35174",
+      "totalForks": "3478",
+      "growth": "+9153",
+      "growthValue": 9153,
+      "rank": 5
     },
     {
       "name": "cathrynlavery/diagram-design",
       "link": "https://github.com/cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "totalStars": "78863",
-      "totalForks": "5502",
-      "growth": "+626",
-      "growthValue": 626,
-      "rank": 4
-    },
-    {
-      "name": "XiaoYouChR/Ghost-Downloader-3",
-      "link": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "description": "The only downloader you need. 下载器的集大成者。",
-      "language": "Python",
-      "totalStars": "24533",
-      "totalForks": "1749",
-      "growth": "+576",
-      "growthValue": 576,
-      "rank": 5
-    },
-    {
-      "name": "mvanhorn/last30days-skill",
-      "link": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "totalStars": "80439",
-      "totalForks": "7431",
-      "growth": "+523",
-      "growthValue": 523,
+      "totalStars": "79087",
+      "totalForks": "5538",
+      "growth": "+4655",
+      "growthValue": 4655,
       "rank": 6
     },
     {
@@ -71,256 +183,122 @@
       "link": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
-      "totalStars": "21847",
-      "totalForks": "3026",
-      "growth": "+516",
-      "growthValue": 516,
+      "totalStars": "22017",
+      "totalForks": "3066",
+      "growth": "+4446",
+      "growthValue": 4446,
       "rank": 7
     },
     {
-      "name": "HKUDS/CLI-Anything",
-      "link": "https://github.com/HKUDS/CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
-      "language": "Python",
-      "totalStars": "70747",
-      "totalForks": "6643",
-      "growth": "+500",
-      "growthValue": 500,
+      "name": "obra/superpowers",
+      "link": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "totalStars": "332718",
+      "totalForks": "29819",
+      "growth": "+4440",
+      "growthValue": 4440,
       "rank": 8
-    },
-    {
-      "name": "jingyaogong/minimind",
-      "link": "https://github.com/jingyaogong/minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "language": "Python",
-      "totalStars": "75472",
-      "totalForks": "10011",
-      "growth": "+378",
-      "growthValue": 378,
-      "rank": 9
-    },
-    {
-      "name": "google-labs-code/stitch-skills",
-      "link": "https://github.com/google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "totalStars": "16306",
-      "totalForks": "1867",
-      "growth": "+374",
-      "growthValue": 374,
-      "rank": 10
-    }
-  ],
-  "weekly": [
-    {
-      "name": "jiwoochris/artex-global",
-      "link": "https://github.com/jiwoochris/artex-global",
-      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
-      "language": "Go",
-      "totalStars": "5893",
-      "totalForks": "4343",
-      "growth": "+5893",
-      "growthValue": 5893,
-      "rank": 1
     },
     {
       "name": "mvanhorn/last30days-skill",
       "link": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "totalStars": "80439",
-      "totalForks": "7431",
-      "growth": "+4099",
-      "growthValue": 4099,
-      "rank": 2
+      "totalStars": "80598",
+      "totalForks": "7476",
+      "growth": "+4258",
+      "growthValue": 4258,
+      "rank": 9
+    },
+    {
+      "name": "HKUDS/CLI-Anything",
+      "link": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+      "language": "Python",
+      "totalStars": "70913",
+      "totalForks": "6675",
+      "growth": "+3938",
+      "growthValue": 3938,
+      "rank": 10
+    },
+    {
+      "name": "toeverything/AFFiNE",
+      "link": "https://github.com/toeverything/AFFiNE",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "language": "TypeScript",
+      "totalStars": "82358",
+      "totalForks": "6222",
+      "growth": "+2930",
+      "growthValue": 2930,
+      "rank": 11
     },
     {
       "name": "google-labs-code/stitch-skills",
       "link": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "totalStars": "16306",
-      "totalForks": "1867",
-      "growth": "+2725",
-      "growthValue": 2725,
-      "rank": 3
-    },
-    {
-      "name": "n8n-io/nod",
-      "link": "https://github.com/n8n-io/nod",
-      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "language": "TypeScript",
-      "totalStars": "6646",
-      "totalForks": "954",
-      "growth": "+2351",
-      "growthValue": 2351,
-      "rank": 4
-    },
-    {
-      "name": "kajisho5/ffmpeg-skill",
-      "link": "https://github.com/kajisho5/ffmpeg-skill",
-      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-      "language": "Python",
-      "totalStars": "14120",
-      "totalForks": "1107",
-      "growth": "+2239",
-      "growthValue": 2239,
-      "rank": 5
-    },
-    {
-      "name": "obsidianmd/obsidian-skills",
-      "link": "https://github.com/obsidianmd/obsidian-skills",
-      "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
-      "language": "Shell",
-      "totalStars": "56176",
-      "totalForks": "3964",
-      "growth": "+1855",
-      "growthValue": 1855,
-      "rank": 6
-    },
-    {
-      "name": "meta/astryx",
-      "link": "https://github.com/meta/astryx",
-      "description": "An open source design system that's fully customizable and agent ready",
-      "language": "TypeScript",
-      "totalStars": "34814",
-      "totalForks": "2711",
-      "growth": "+1285",
-      "growthValue": 1285,
-      "rank": 7
-    },
-    {
-      "name": "alibaba/open-code-review",
-      "link": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "totalStars": "58138",
-      "totalForks": "4626",
-      "growth": "+1250",
-      "growthValue": 1250,
-      "rank": 8
-    },
-    {
-      "name": "GoogleChrome/modern-web-guidance-src",
-      "link": "https://github.com/GoogleChrome/modern-web-guidance-src",
-      "description": "Keep your coding agent up to date with the latest web best practices",
-      "language": "TypeScript",
-      "totalStars": "12568",
-      "totalForks": "760",
-      "growth": "+1119",
-      "growthValue": 1119,
-      "rank": 9
-    },
-    {
-      "name": "backnotprop/plannotator",
-      "link": "https://github.com/backnotprop/plannotator",
-      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
-      "language": "TypeScript",
-      "totalStars": "16420",
-      "totalForks": "1383",
-      "growth": "+1002",
-      "growthValue": 1002,
-      "rank": 10
-    },
-    {
-      "name": "tradermonty/claude-trading-skills",
-      "link": "https://github.com/tradermonty/claude-trading-skills",
-      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
-      "language": "Python",
-      "totalStars": "9695",
-      "totalForks": "1520",
-      "growth": "+973",
-      "growthValue": 973,
-      "rank": 11
-    },
-    {
-      "name": "we-promise/sure",
-      "link": "https://github.com/we-promise/sure",
-      "description": "The personal finance app for everyone (by everyone)",
-      "language": "Ruby",
-      "totalStars": "19062",
-      "totalForks": "1615",
-      "growth": "+849",
-      "growthValue": 849,
+      "totalStars": "16421",
+      "totalForks": "1893",
+      "growth": "+2840",
+      "growthValue": 2840,
       "rank": 12
     },
     {
-      "name": "ChromeDevTools/chrome-devtools-mcp",
-      "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "totalStars": "60424",
-      "totalForks": "4859",
-      "growth": "+802",
-      "growthValue": 802,
+      "name": "anthropics/formal-math",
+      "link": "https://github.com/anthropics/formal-math",
+      "description": "",
+      "language": "Lean",
+      "totalStars": "1886",
+      "totalForks": "244",
+      "growth": "+1886",
+      "growthValue": 1886,
       "rank": 13
     },
     {
-      "name": "ag-ui-protocol/ag-ui",
-      "link": "https://github.com/ag-ui-protocol/ag-ui",
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "name": "cursor/plugins",
+      "link": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "totalStars": "22592",
-      "totalForks": "2053",
-      "growth": "+649",
-      "growthValue": 649,
+      "totalStars": "21595",
+      "totalForks": "2594",
+      "growth": "+1590",
+      "growthValue": 1590,
       "rank": 14
-    },
-    {
-      "name": "dream-num/univer",
-      "link": "https://github.com/dream-num/univer",
-      "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
-      "language": "TypeScript",
-      "totalStars": "32526",
-      "totalForks": "2852",
-      "growth": "+468",
-      "growthValue": 468,
-      "rank": 15
-    },
-    {
-      "name": "pookjw/HermesEnabler",
-      "link": "https://github.com/pookjw/HermesEnabler",
-      "description": "Enable Hermès Watch Faces on any Apple Watch devices",
-      "language": "Objective-C",
-      "totalStars": "2789",
-      "totalForks": "219",
-      "growth": "+212",
-      "growthValue": 212,
-      "rank": 16
     }
   ],
   "monthly": [
+    {
+      "name": "LadybirdBrowser/ladybird",
+      "link": "https://github.com/LadybirdBrowser/ladybird",
+      "description": "Truly independent web browser",
+      "language": "Rust",
+      "totalStars": "70405",
+      "totalForks": "3390",
+      "growth": "+70405",
+      "growthValue": 70405,
+      "rank": 1
+    },
     {
       "name": "pingdotgg/t3code",
       "link": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "totalStars": "88891",
-      "totalForks": "15379",
-      "growth": "+42536",
-      "growthValue": 42536,
-      "rank": 1
+      "totalStars": "89295",
+      "totalForks": "15428",
+      "growth": "+42940",
+      "growthValue": 42940,
+      "rank": 2
     },
     {
       "name": "elementalsouls/Claude-BugHunter",
       "link": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "totalStars": "34855",
-      "totalForks": "3413",
-      "growth": "+28607",
-      "growthValue": 28607,
-      "rank": 2
-    },
-    {
-      "name": "cloudflare/security-audit-skill",
-      "link": "https://github.com/cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "totalStars": "82158",
-      "totalForks": "5602",
-      "growth": "+23088",
-      "growthValue": 23088,
+      "totalStars": "35174",
+      "totalForks": "3478",
+      "growth": "+28926",
+      "growthValue": 28926,
       "rank": 3
     },
     {
@@ -328,187 +306,165 @@
       "link": "https://github.com/sherlock-project/sherlock",
       "description": "Hunt down social media accounts by username across social networks",
       "language": "Python",
-      "totalStars": "120899",
-      "totalForks": "13720",
-      "growth": "+20748",
-      "growthValue": 20748,
+      "totalStars": "121011",
+      "totalForks": "13729",
+      "growth": "+20860",
+      "growthValue": 20860,
       "rank": 4
     },
     {
-      "name": "pbakaus/impeccable",
-      "link": "https://github.com/pbakaus/impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "language": "Rust",
-      "totalStars": "121743",
-      "totalForks": "7351",
-      "growth": "+19072",
-      "growthValue": 19072,
+      "name": "obra/superpowers",
+      "link": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "totalStars": "332718",
+      "totalForks": "29819",
+      "growth": "+20339",
+      "growthValue": 20339,
       "rank": 5
-    },
-    {
-      "name": "Nutlope/hallmark",
-      "link": "https://github.com/Nutlope/hallmark",
-      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
-      "language": "CSS",
-      "totalStars": "66495",
-      "totalForks": "3707",
-      "growth": "+18674",
-      "growthValue": 18674,
-      "rank": 6
     },
     {
       "name": "milind-soni/OpenMausBot",
       "link": "https://github.com/milind-soni/OpenMausBot",
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
-      "totalStars": "30422",
-      "totalForks": "4343",
-      "growth": "+17251",
-      "growthValue": 17251,
-      "rank": 7
+      "totalStars": "30540",
+      "totalForks": "4353",
+      "growth": "+17369",
+      "growthValue": 17369,
+      "rank": 6
     },
     {
       "name": "anthropics/skills",
       "link": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "totalStars": "204180",
-      "totalForks": "23913",
-      "growth": "+16796",
-      "growthValue": 16796,
+      "totalStars": "204322",
+      "totalForks": "23942",
+      "growth": "+16938",
+      "growthValue": 16938,
+      "rank": 7
+    },
+    {
+      "name": "NVIDIA/auto-ontology",
+      "link": "https://github.com/NVIDIA/auto-ontology",
+      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+      "language": "Python",
+      "totalStars": "19156",
+      "totalForks": "1741",
+      "growth": "+14497",
+      "growthValue": 14497,
       "rank": 8
     },
     {
-      "name": "heygen-com/hyperframes",
-      "link": "https://github.com/heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "language": "TypeScript",
-      "totalStars": "95582",
-      "totalForks": "9030",
-      "growth": "+16714",
-      "growthValue": 16714,
+      "name": "mvanhorn/last30days-skill",
+      "link": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "totalStars": "80598",
+      "totalForks": "7476",
+      "growth": "+12499",
+      "growthValue": 12499,
       "rank": 9
     },
     {
-      "name": "Jakeschincariol/replica-skill",
-      "link": "https://github.com/Jakeschincariol/replica-skill",
-      "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
+      "name": "HKUDS/CLI-Anything",
+      "link": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
       "language": "Python",
-      "totalStars": "11463",
-      "totalForks": "2092",
-      "growth": "+11463",
-      "growthValue": 11463,
+      "totalStars": "70913",
+      "totalForks": "6675",
+      "growth": "+11239",
+      "growthValue": 11239,
       "rank": 10
-    },
-    {
-      "name": "HKUDS/DeepTutor",
-      "link": "https://github.com/HKUDS/DeepTutor",
-      "description": "DeepTutor: Lifelong Personalized Tutoring.https://deeptutor.info/.",
-      "language": "Python",
-      "totalStars": "65521",
-      "totalForks": "7880",
-      "growth": "+10110",
-      "growthValue": 10110,
-      "rank": 11
     },
     {
       "name": "vercel-labs/agent-browser",
       "link": "https://github.com/vercel-labs/agent-browser",
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
-      "totalStars": "55414",
-      "totalForks": "3865",
-      "growth": "+9603",
-      "growthValue": 9603,
-      "rank": 12
-    },
-    {
-      "name": "thedotmack/claude-mem",
-      "link": "https://github.com/thedotmack/claude-mem",
-      "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-      "language": "TypeScript",
-      "totalStars": "121673",
-      "totalForks": "10600",
-      "growth": "+8956",
-      "growthValue": 8956,
-      "rank": 13
-    },
-    {
-      "name": "AgriciDaniel/claude-seo",
-      "link": "https://github.com/AgriciDaniel/claude-seo",
-      "description": "Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.",
-      "language": "Python",
-      "totalStars": "34584",
-      "totalForks": "4339",
-      "growth": "+7962",
-      "growthValue": 7962,
-      "rank": 14
-    },
-    {
-      "name": "Ebony-Vinyl/dsh-our-free-model",
-      "link": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
-      "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "language": "JavaScript",
-      "totalStars": "93921",
-      "totalForks": "2672",
-      "growth": "+7918",
-      "growthValue": 7918,
-      "rank": 15
+      "totalStars": "55488",
+      "totalForks": "3869",
+      "growth": "+9677",
+      "growthValue": 9677,
+      "rank": 11
     },
     {
       "name": "kajisho5/ffmpeg-skill",
       "link": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "totalStars": "14120",
-      "totalForks": "1107",
-      "growth": "+7461",
-      "growthValue": 7461,
-      "rank": 16
+      "totalStars": "14218",
+      "totalForks": "1111",
+      "growth": "+7559",
+      "growthValue": 7559,
+      "rank": 12
     },
     {
       "name": "google-labs-code/stitch-skills",
       "link": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "totalStars": "16306",
-      "totalForks": "1867",
-      "growth": "+7094",
-      "growthValue": 7094,
-      "rank": 17
+      "totalStars": "16421",
+      "totalForks": "1893",
+      "growth": "+7209",
+      "growthValue": 7209,
+      "rank": 13
+    },
+    {
+      "name": "ZhuLinsen/daily_stock_analysis",
+      "link": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "language": "Python",
+      "totalStars": "75950",
+      "totalForks": "59456",
+      "growth": "+7147",
+      "growthValue": 7147,
+      "rank": 14
+    },
+    {
+      "name": "google/elephant-goldfish-model",
+      "link": "https://github.com/google/elephant-goldfish-model",
+      "description": "Open-source plugin for designing and reviewing software with agents",
+      "language": "Python",
+      "totalStars": "24891",
+      "totalForks": "1840",
+      "growth": "+6326",
+      "growthValue": 6326,
+      "rank": 15
+    },
+    {
+      "name": "p-e-w/heretic",
+      "link": "https://github.com/p-e-w/heretic",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "language": "Python",
+      "totalStars": "45432",
+      "totalForks": "8533",
+      "growth": "+6316",
+      "growthValue": 6316,
+      "rank": 16
     },
     {
       "name": "backnotprop/plannotator",
       "link": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "totalStars": "16420",
-      "totalForks": "1383",
-      "growth": "+6025",
-      "growthValue": 6025,
-      "rank": 18
+      "totalStars": "16481",
+      "totalForks": "1388",
+      "growth": "+6086",
+      "growthValue": 6086,
+      "rank": 17
     },
     {
-      "name": "Jakeschincariol/instagram-agent-skill",
-      "link": "https://github.com/Jakeschincariol/instagram-agent-skill",
-      "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
+      "name": "tradermonty/claude-trading-skills",
+      "link": "https://github.com/tradermonty/claude-trading-skills",
+      "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "totalStars": "11922",
-      "totalForks": "1842",
-      "growth": "+4582",
-      "growthValue": 4582,
-      "rank": 19
-    },
-    {
-      "name": "yetone/magpie",
-      "link": "https://github.com/yetone/magpie",
-      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "language": "Go",
-      "totalStars": "45550",
-      "totalForks": "4188",
-      "growth": "+4546",
-      "growthValue": 4546,
-      "rank": 20
+      "totalStars": "9734",
+      "totalForks": "1524",
+      "growth": "+5634",
+      "growthValue": 5634,
+      "rank": 18
     }
   ],
   "stars_history": {
@@ -634,7 +590,7 @@
       "2026-12-01": 331005,
       "2026-12-02": 330782,
       "2026-12-03": 331832,
-      "2026-12-04": 332493
+      "2026-12-04": 332718
     },
     "yikart/AiToEarn": {
       "2026-05-13": 12446,
@@ -826,7 +782,8 @@
       "2026-11-11": 321934,
       "2026-11-12": 322940,
       "2026-11-13": 323748,
-      "2026-11-14": 324071
+      "2026-11-14": 324071,
+      "2026-12-04": 339299
     },
     "ArthurBrussee/brush": {
       "2026-05-13": 4234
@@ -1328,7 +1285,8 @@
       "2026-11-01": 119443,
       "2026-11-02": 119947,
       "2026-11-03": 120292,
-      "2026-11-04": 120514
+      "2026-11-04": 120514,
+      "2026-12-04": 124930
     },
     "Anil-matcha/Open-Generative-AI": {
       "2026-05-13": 13094,
@@ -1532,7 +1490,7 @@
       "2026-12-01": 202896,
       "2026-12-02": 203363,
       "2026-12-03": 203859,
-      "2026-12-04": 204180
+      "2026-12-04": 204322
     },
     "czlonkowski/n8n-mcp": {
       "2026-05-15": 20861,
@@ -1724,7 +1682,7 @@
       "2026-12-01": 68973,
       "2026-12-02": 69584,
       "2026-12-03": 70247,
-      "2026-12-04": 70747
+      "2026-12-04": 70913
     },
     "calcom/cal.diy": {
       "2026-05-17": 43218,
@@ -4121,7 +4079,7 @@
       "2026-12-01": 78373,
       "2026-12-02": 79112,
       "2026-12-03": 79916,
-      "2026-12-04": 80439
+      "2026-12-04": 80598
     },
     "apple/container": {
       "2026-06-15": 37435,
@@ -4867,7 +4825,7 @@
       "2026-12-01": 20680,
       "2026-12-02": 20915,
       "2026-12-03": 21236,
-      "2026-12-04": 21481
+      "2026-12-04": 21595
     },
     "rmyndharis/OpenWA": {
       "2026-06-16": 9056,
@@ -5409,7 +5367,8 @@
       "2026-11-16": 72795,
       "2026-11-17": 73074,
       "2026-11-18": 73331,
-      "2026-11-19": 73445
+      "2026-11-19": 73445,
+      "2026-12-04": 75950
     },
     "bytedance/deer-flow": {
       "2026-06-21": 72521,
@@ -5938,7 +5897,8 @@
       "2026-10-25": 105749,
       "2026-10-26": 106726,
       "2026-10-27": 107758,
-      "2026-10-28": 108457
+      "2026-10-28": 108457,
+      "2026-12-04": 156142
     },
     "run-llama/liteparse": {
       "2026-06-23": 10801,
@@ -6891,7 +6851,7 @@
       "2026-12-01": 60003,
       "2026-12-02": 60124,
       "2026-12-03": 60289,
-      "2026-12-04": 60424
+      "2026-12-04": 60524
     },
     "actions/checkout": {
       "2026-07-02": 8147,
@@ -7490,7 +7450,8 @@
       "2026-07-09": 99565,
       "2026-07-10": 100138,
       "2026-09-01": 112670,
-      "2026-09-02": 113214
+      "2026-09-02": 113214,
+      "2026-12-04": 132824
     },
     "anthropics/claude-cookbooks": {
       "2026-07-09": 47109,
@@ -7638,7 +7599,7 @@
       "2026-12-01": 14952,
       "2026-12-02": 15367,
       "2026-12-03": 15932,
-      "2026-12-04": 16306
+      "2026-12-04": 16421
     },
     "hashicorp/terraform": {
       "2026-07-10": 49141,
@@ -7948,7 +7909,7 @@
       "2026-12-01": 85282,
       "2026-12-02": 86545,
       "2026-12-03": 87934,
-      "2026-12-04": 88891
+      "2026-12-04": 89295
     },
     "virattt/ai-hedge-fund": {
       "2026-07-12": 61361,
@@ -9733,7 +9694,8 @@
       "2026-08-12": 65477,
       "2026-08-13": 65549,
       "2026-08-14": 65619,
-      "2026-08-15": 65649
+      "2026-08-15": 65649,
+      "2026-12-04": 70405
     },
     "litu54/DevOps-Interview-Guide": {
       "2026-08-08": 685,
@@ -9923,7 +9885,7 @@
       "2026-12-01": 76416,
       "2026-12-02": 77340,
       "2026-12-03": 78237,
-      "2026-12-04": 78863
+      "2026-12-04": 79087
     },
     "nvm-sh/nvm": {
       "2026-08-11": 94471,
@@ -11060,7 +11022,8 @@
       "2026-09-06": 30675,
       "2026-11-02": 38050,
       "2026-11-03": 38694,
-      "2026-11-04": 39116
+      "2026-11-04": 39116,
+      "2026-12-04": 45432
     },
     "bigskysoftware/htmx": {
       "2026-08-29": 49106,
@@ -12197,7 +12160,7 @@
       "2026-12-01": 19622,
       "2026-12-02": 20426,
       "2026-12-03": 21331,
-      "2026-12-04": 21847
+      "2026-12-04": 22017
     },
     "FlashML-org/FreeToken": {
       "2026-09-21": 13460,
@@ -13082,7 +13045,7 @@
       "2026-12-01": 29458,
       "2026-12-02": 29842,
       "2026-12-03": 30191,
-      "2026-12-04": 30422
+      "2026-12-04": 30540
     },
     "CopilotKit/OpenBot": {
       "2026-10-29": 8018,
@@ -13203,7 +13166,8 @@
       "2026-11-11": 11804,
       "2026-11-12": 12203,
       "2026-11-13": 12522,
-      "2026-11-14": 12672
+      "2026-11-14": 12672,
+      "2026-12-04": 19156
     },
     "The-PR-Agent/pr-agent": {
       "2026-11-04": 14680,
@@ -13272,7 +13236,7 @@
       "2026-12-01": 54848,
       "2026-12-02": 55025,
       "2026-12-03": 55254,
-      "2026-12-04": 55414
+      "2026-12-04": 55488
     },
     "zed-industries/zed": {
       "2026-11-06": 93463,
@@ -13378,7 +13342,7 @@
       "2026-12-01": 119751,
       "2026-12-02": 120152,
       "2026-12-03": 120618,
-      "2026-12-04": 120899
+      "2026-12-04": 121011
     },
     "mbillow/localthings": {
       "2026-11-07": 1012,
@@ -13548,7 +13512,7 @@
       "2026-12-01": 15922,
       "2026-12-02": 16101,
       "2026-12-03": 16277,
-      "2026-12-04": 16420
+      "2026-12-04": 16481
     },
     "louislam/uptime-kuma": {
       "2026-11-13": 93804,
@@ -13577,7 +13541,7 @@
       "2026-12-01": 9258,
       "2026-12-02": 9410,
       "2026-12-03": 9580,
-      "2026-12-04": 9695
+      "2026-12-04": 9734
     },
     "Likely7/Veyra-NRVideo": {
       "2026-11-13": 1578,
@@ -13588,7 +13552,8 @@
       "2026-11-13": 18565,
       "2026-11-14": 19074,
       "2026-11-15": 19659,
-      "2026-11-16": 20356
+      "2026-11-16": 20356,
+      "2026-12-04": 24891
     },
     "Vincentwei1021/video-shotcraft": {
       "2026-11-14": 19520,
@@ -13654,7 +13619,7 @@
       "2026-12-01": 30485,
       "2026-12-02": 32087,
       "2026-12-03": 33778,
-      "2026-12-04": 34855
+      "2026-12-04": 35174
     },
     "NVIDIA/SkillEvaluator": {
       "2026-11-15": 1544,
@@ -13702,7 +13667,7 @@
       "2026-12-01": 13108,
       "2026-12-02": 13472,
       "2026-12-03": 13858,
-      "2026-12-04": 14120
+      "2026-12-04": 14218
     },
     "astral-sh/uv": {
       "2026-11-18": 92207,
@@ -13791,7 +13756,7 @@
       "2026-12-01": 80938,
       "2026-12-02": 81409,
       "2026-12-03": 81928,
-      "2026-12-04": 82279
+      "2026-12-04": 82358
     },
     "XiaoYouChR/Ghost-Downloader-3": {
       "2026-11-19": 12633,
@@ -13883,8 +13848,32 @@
     },
     "Jakeschincariol/replica-skill": {
       "2026-12-04": 11463
+    },
+    "bitcoin/bitcoin": {
+      "2026-12-04": 90953
+    },
+    "thesysdev/openui": {
+      "2026-12-04": 16970
+    },
+    "andrewyng/openworker": {
+      "2026-12-04": 20303
+    },
+    "Universidade-Livre/ciencia-da-computacao": {
+      "2026-12-04": 21258
+    },
+    "ravindu644/Droidspaces-OSS": {
+      "2026-12-04": 2990
+    },
+    "Infisical/infisical": {
+      "2026-12-04": 31225
+    },
+    "anthropics/formal-math": {
+      "2026-12-04": 1886
+    },
+    "yc-software/qm": {
+      "2026-12-04": 16243
     }
   },
-  "lastUpdated": "2026-12-04 08:43",
-  "generatedAt": "2026-12-04T08:43:00.616130+00:00"
+  "lastUpdated": "2026-12-04 17:47",
+  "generatedAt": "2026-12-04T17:47:53.411831+00:00"
 }
