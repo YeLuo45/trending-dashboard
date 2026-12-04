@@ -1,69 +1,69 @@
 {
   "projects": [
     {
+      "name": "jiwoochris/artex-global",
+      "link": "https://github.com/jiwoochris/artex-global",
+      "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+      "language": "Go",
+      "totalStars": "5893",
+      "totalForks": "4343",
+      "growth": "+5893",
+      "growthValue": 5893,
+      "rank": 1
+    },
+    {
       "name": "mvanhorn/last30days-skill",
       "link": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "totalStars": "79916",
-      "totalForks": "7338",
-      "growth": "+4195",
-      "growthValue": 4195,
-      "rank": 1
+      "totalStars": "80439",
+      "totalForks": "7431",
+      "growth": "+4099",
+      "growthValue": 4099,
+      "rank": 2
     },
     {
       "name": "google-labs-code/stitch-skills",
       "link": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "totalStars": "15932",
-      "totalForks": "1838",
-      "growth": "+2657",
-      "growthValue": 2657,
-      "rank": 2
+      "totalStars": "16306",
+      "totalForks": "1867",
+      "growth": "+2725",
+      "growthValue": 2725,
+      "rank": 3
     },
     {
       "name": "n8n-io/nod",
       "link": "https://github.com/n8n-io/nod",
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
-      "totalStars": "6388",
-      "totalForks": "930",
-      "growth": "+2391",
-      "growthValue": 2391,
-      "rank": 3
+      "totalStars": "6646",
+      "totalForks": "954",
+      "growth": "+2351",
+      "growthValue": 2351,
+      "rank": 4
     },
     {
       "name": "kajisho5/ffmpeg-skill",
       "link": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "totalStars": "13858",
-      "totalForks": "1091",
-      "growth": "+2352",
-      "growthValue": 2352,
-      "rank": 4
+      "totalStars": "14120",
+      "totalForks": "1107",
+      "growth": "+2239",
+      "growthValue": 2239,
+      "rank": 5
     },
     {
       "name": "obsidianmd/obsidian-skills",
       "link": "https://github.com/obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "totalStars": "55971",
-      "totalForks": "3956",
-      "growth": "+1981",
-      "growthValue": 1981,
-      "rank": 5
-    },
-    {
-      "name": "alibaba/open-code-review",
-      "link": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "totalStars": "57979",
-      "totalForks": "4630",
-      "growth": "+1348",
-      "growthValue": 1348,
+      "totalStars": "56176",
+      "totalForks": "3964",
+      "growth": "+1855",
+      "growthValue": 1855,
       "rank": 6
     },
     {
@@ -71,100 +71,111 @@
       "link": "https://github.com/meta/astryx",
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
-      "totalStars": "34584",
-      "totalForks": "2694",
+      "totalStars": "34814",
+      "totalForks": "2711",
+      "growth": "+1285",
+      "growthValue": 1285,
+      "rank": 7
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "link": "https://github.com/alibaba/open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "language": "Go",
+      "totalStars": "58138",
+      "totalForks": "4626",
       "growth": "+1250",
       "growthValue": 1250,
-      "rank": 7
+      "rank": 8
     },
     {
       "name": "GoogleChrome/modern-web-guidance-src",
       "link": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
-      "totalStars": "12468",
-      "totalForks": "783",
-      "growth": "+1219",
-      "growthValue": 1219,
-      "rank": 8
+      "totalStars": "12568",
+      "totalForks": "760",
+      "growth": "+1119",
+      "growthValue": 1119,
+      "rank": 9
     },
     {
       "name": "backnotprop/plannotator",
       "link": "https://github.com/backnotprop/plannotator",
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
-      "totalStars": "16277",
-      "totalForks": "1391",
-      "growth": "+1023",
-      "growthValue": 1023,
-      "rank": 9
+      "totalStars": "16420",
+      "totalForks": "1383",
+      "growth": "+1002",
+      "growthValue": 1002,
+      "rank": 10
     },
     {
       "name": "tradermonty/claude-trading-skills",
       "link": "https://github.com/tradermonty/claude-trading-skills",
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
-      "totalStars": "9580",
-      "totalForks": "1529",
-      "growth": "+984",
-      "growthValue": 984,
-      "rank": 10
+      "totalStars": "9695",
+      "totalForks": "1520",
+      "growth": "+973",
+      "growthValue": 973,
+      "rank": 11
     },
     {
       "name": "we-promise/sure",
       "link": "https://github.com/we-promise/sure",
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
-      "totalStars": "18902",
-      "totalForks": "1606",
-      "growth": "+815",
-      "growthValue": 815,
-      "rank": 11
+      "totalStars": "19062",
+      "totalForks": "1615",
+      "growth": "+849",
+      "growthValue": 849,
+      "rank": 12
     },
     {
       "name": "ChromeDevTools/chrome-devtools-mcp",
       "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "totalStars": "60289",
-      "totalForks": "4851",
-      "growth": "+788",
-      "growthValue": 788,
-      "rank": 12
+      "totalStars": "60424",
+      "totalForks": "4859",
+      "growth": "+802",
+      "growthValue": 802,
+      "rank": 13
     },
     {
       "name": "ag-ui-protocol/ag-ui",
       "link": "https://github.com/ag-ui-protocol/ag-ui",
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
-      "totalStars": "22533",
-      "totalForks": "2071",
-      "growth": "+696",
-      "growthValue": 696,
-      "rank": 13
+      "totalStars": "22592",
+      "totalForks": "2053",
+      "growth": "+649",
+      "growthValue": 649,
+      "rank": 14
     },
     {
       "name": "dream-num/univer",
       "link": "https://github.com/dream-num/univer",
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
-      "totalStars": "32452",
-      "totalForks": "2851",
-      "growth": "+485",
-      "growthValue": 485,
-      "rank": 14
+      "totalStars": "32526",
+      "totalForks": "2852",
+      "growth": "+468",
+      "growthValue": 468,
+      "rank": 15
     },
     {
       "name": "pookjw/HermesEnabler",
       "link": "https://github.com/pookjw/HermesEnabler",
       "description": "Enable Hermès Watch Faces on any Apple Watch devices",
       "language": "Objective-C",
-      "totalStars": "2767",
-      "totalForks": "217",
-      "growth": "+223",
-      "growthValue": 223,
-      "rank": 15
+      "totalStars": "2789",
+      "totalForks": "219",
+      "growth": "+212",
+      "growthValue": 212,
+      "rank": 16
     }
   ],
-  "lastUpdated": "2026-12-03 11:04"
+  "lastUpdated": "2026-12-04 08:43"
 }
