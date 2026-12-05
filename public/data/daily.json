@@ -1,58 +1,58 @@
 {
   "projects": [
     {
+      "name": "BitterSecurity/Decepticon",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "totalStars": "7224",
+      "totalForks": "1461",
+      "growth": "+7224",
+      "growthValue": 7224,
+      "rank": 1
+    },
+    {
       "name": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "totalStars": "339299",
-      "totalForks": "28639",
-      "growth": "+339299",
-      "growthValue": 339299,
-      "rank": 1
+      "totalStars": "339614",
+      "totalForks": "28714",
+      "growth": "+315",
+      "growthValue": 315,
+      "rank": 2
+    },
+    {
+      "name": "thesysdev/openui",
+      "link": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "totalStars": "17270",
+      "totalForks": "1206",
+      "growth": "+300",
+      "growthValue": 300,
+      "rank": 3
     },
     {
       "name": "TauricResearch/TradingAgents",
       "link": "https://github.com/TauricResearch/TradingAgents",
       "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
-      "totalStars": "124930",
-      "totalForks": "23868",
-      "growth": "+124930",
-      "growthValue": 124930,
-      "rank": 2
-    },
-    {
-      "name": "bitcoin/bitcoin",
-      "link": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "totalStars": "90953",
-      "totalForks": "39485",
-      "growth": "+90953",
-      "growthValue": 90953,
-      "rank": 3
+      "totalStars": "125174",
+      "totalForks": "23933",
+      "growth": "+244",
+      "growthValue": 244,
+      "rank": 4
     },
     {
       "name": "Infisical/infisical",
       "link": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
-      "totalStars": "31225",
-      "totalForks": "2533",
-      "growth": "+31225",
-      "growthValue": 31225,
-      "rank": 4
-    },
-    {
-      "name": "Universidade-Livre/ciencia-da-computacao",
-      "link": "https://github.com/Universidade-Livre/ciencia-da-computacao",
-      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-      "language": "",
-      "totalStars": "21258",
-      "totalForks": "1712",
-      "growth": "+21258",
-      "growthValue": 21258,
+      "totalStars": "31411",
+      "totalForks": "2577",
+      "growth": "+186",
+      "growthValue": 186,
       "rank": 5
     },
     {
@@ -60,56 +60,56 @@
       "link": "https://github.com/andrewyng/openworker",
       "description": "",
       "language": "Python",
-      "totalStars": "20303",
-      "totalForks": "2917",
-      "growth": "+20303",
-      "growthValue": 20303,
+      "totalStars": "20452",
+      "totalForks": "2960",
+      "growth": "+149",
+      "growthValue": 149,
       "rank": 6
-    },
-    {
-      "name": "thesysdev/openui",
-      "link": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "totalStars": "16970",
-      "totalForks": "1161",
-      "growth": "+16970",
-      "growthValue": 16970,
-      "rank": 7
     },
     {
       "name": "ravindu644/Droidspaces-OSS",
       "link": "https://github.com/ravindu644/Droidspaces-OSS",
       "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
       "language": "Kotlin",
-      "totalStars": "2990",
-      "totalForks": "322",
-      "growth": "+2990",
-      "growthValue": 2990,
-      "rank": 8
-    },
-    {
-      "name": "cursor/plugins",
-      "link": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "totalStars": "21595",
-      "totalForks": "2594",
-      "growth": "+359",
-      "growthValue": 359,
-      "rank": 9
+      "totalStars": "3107",
+      "totalForks": "367",
+      "growth": "+117",
+      "growthValue": 117,
+      "rank": 7
     },
     {
       "name": "ChromeDevTools/chrome-devtools-mcp",
       "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "totalStars": "60524",
-      "totalForks": "4865",
-      "growth": "+235",
-      "growthValue": 235,
+      "totalStars": "60639",
+      "totalForks": "4912",
+      "growth": "+115",
+      "growthValue": 115,
+      "rank": 8
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "link": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "totalStars": "91056",
+      "totalForks": "39541",
+      "growth": "+103",
+      "growthValue": 103,
+      "rank": 9
+    },
+    {
+      "name": "cursor/plugins",
+      "link": "https://github.com/cursor/plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "totalStars": "21678",
+      "totalForks": "2636",
+      "growth": "+83",
+      "growthValue": 83,
       "rank": 10
     }
   ],
-  "lastUpdated": "2026-12-04 17:47"
+  "lastUpdated": "2026-12-05 02:48"
 }
