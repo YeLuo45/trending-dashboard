@@ -1,159 +1,148 @@
 {
   "projects": [
     {
-      "name": "elementalsouls/Claude-BugHunter",
-      "link": "https://github.com/elementalsouls/Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "language": "Python",
-      "totalStars": "35339",
-      "totalForks": "3495",
-      "growth": "+8118",
-      "growthValue": 8118,
-      "rank": 1
-    },
-    {
       "name": "cathrynlavery/diagram-design",
       "link": "https://github.com/cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "totalStars": "79213",
-      "totalForks": "5547",
-      "growth": "+4319",
-      "growthValue": 4319,
-      "rank": 2
+      "totalStars": "79360",
+      "totalForks": "5559",
+      "growth": "+4466",
+      "growthValue": 4466,
+      "rank": 1
     },
     {
       "name": "zhouxiaoka/autoclip",
       "link": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
-      "totalStars": "22111",
-      "totalForks": "3072",
-      "growth": "+4020",
-      "growthValue": 4020,
-      "rank": 3
+      "totalStars": "22231",
+      "totalForks": "3087",
+      "growth": "+4140",
+      "growthValue": 4140,
+      "rank": 2
     },
     {
       "name": "mvanhorn/last30days-skill",
       "link": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "totalStars": "80721",
-      "totalForks": "7496",
-      "growth": "+3910",
-      "growthValue": 3910,
-      "rank": 4
+      "totalStars": "80866",
+      "totalForks": "7515",
+      "growth": "+4055",
+      "growthValue": 4055,
+      "rank": 3
     },
     {
       "name": "obra/superpowers",
       "link": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "totalStars": "332869",
-      "totalForks": "29831",
-      "growth": "+3810",
-      "growthValue": 3810,
-      "rank": 5
-    },
-    {
-      "name": "HKUDS/CLI-Anything",
-      "link": "https://github.com/HKUDS/CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
-      "language": "Python",
-      "totalStars": "71015",
-      "totalForks": "6691",
-      "growth": "+3529",
-      "growthValue": 3529,
-      "rank": 6
+      "totalStars": "333055",
+      "totalForks": "29850",
+      "growth": "+3996",
+      "growthValue": 3996,
+      "rank": 4
     },
     {
       "name": "google-labs-code/stitch-skills",
       "link": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "totalStars": "16498",
-      "totalForks": "1902",
-      "growth": "+2621",
-      "growthValue": 2621,
-      "rank": 7
+      "totalStars": "16604",
+      "totalForks": "1909",
+      "growth": "+2727",
+      "growthValue": 2727,
+      "rank": 5
     },
     {
-      "name": "toeverything/AFFiNE",
-      "link": "https://github.com/toeverything/AFFiNE",
-      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "language": "TypeScript",
-      "totalStars": "82405",
-      "totalForks": "6225",
-      "growth": "+2536",
-      "growthValue": 2536,
-      "rank": 8
+      "name": "mjmirza/app-store-compliance",
+      "link": "https://github.com/mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "language": "Shell",
+      "totalStars": "11169",
+      "totalForks": "949",
+      "growth": "+2627",
+      "growthValue": 2627,
+      "rank": 6
     },
     {
       "name": "cursor/plugins",
       "link": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "totalStars": "21678",
-      "totalForks": "2636",
-      "growth": "+1510",
-      "growthValue": 1510,
-      "rank": 9
-    },
-    {
-      "name": "VoltAgent/awesome-design-md",
-      "link": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": "",
-      "totalStars": "133534",
-      "totalForks": "14654",
-      "growth": "+710",
-      "growthValue": 710,
-      "rank": 10
+      "totalStars": "21770",
+      "totalForks": "2686",
+      "growth": "+1602",
+      "growthValue": 1602,
+      "rank": 7
     },
     {
       "name": "stablyai/orca",
       "link": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "totalStars": "156621",
-      "totalForks": "10061",
-      "growth": "+479",
-      "growthValue": 479,
-      "rank": 11
+      "totalStars": "157369",
+      "totalForks": "10133",
+      "growth": "+1227",
+      "growthValue": 1227,
+      "rank": 8
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "link": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "",
+      "totalStars": "133978",
+      "totalForks": "14684",
+      "growth": "+1154",
+      "growthValue": 1154,
+      "rank": 9
+    },
+    {
+      "name": "thesysdev/openui",
+      "link": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "totalStars": "17656",
+      "totalForks": "1256",
+      "growth": "+686",
+      "growthValue": 686,
+      "rank": 10
     },
     {
       "name": "p-e-w/heretic",
       "link": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "totalStars": "45519",
-      "totalForks": "8612",
-      "growth": "+87",
-      "growthValue": 87,
-      "rank": 12
+      "totalStars": "45601",
+      "totalForks": "8665",
+      "growth": "+169",
+      "growthValue": 169,
+      "rank": 11
     },
     {
       "name": "anthropics/formal-math",
       "link": "https://github.com/anthropics/formal-math",
       "description": "",
       "language": "Lean",
-      "totalStars": "1929",
-      "totalForks": "251",
-      "growth": "+43",
-      "growthValue": 43,
-      "rank": 13
+      "totalStars": "1978",
+      "totalForks": "256",
+      "growth": "+92",
+      "growthValue": 92,
+      "rank": 12
     },
     {
       "name": "yc-software/qm",
       "link": "https://github.com/yc-software/qm",
       "description": "Multiplayer agent harness for teams",
       "language": "TypeScript",
-      "totalStars": "16277",
-      "totalForks": "2020",
-      "growth": "+34",
-      "growthValue": 34,
-      "rank": 14
+      "totalStars": "16320",
+      "totalForks": "2022",
+      "growth": "+77",
+      "growthValue": 77,
+      "rank": 13
     }
   ],
-  "lastUpdated": "2026-12-05 02:48"
+  "lastUpdated": "2026-12-05 11:38"
 }

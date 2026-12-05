@@ -1,115 +1,115 @@
 {
   "projects": [
     {
-      "name": "BitterSecurity/Decepticon",
-      "link": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "totalStars": "7224",
-      "totalForks": "1461",
-      "growth": "+7224",
-      "growthValue": 7224,
+      "name": "ggml-org/llama.cpp",
+      "link": "https://github.com/ggml-org/llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "totalStars": "137389",
+      "totalForks": "26565",
+      "growth": "+137389",
+      "growthValue": 137389,
       "rank": 1
+    },
+    {
+      "name": "unslothai/unsloth",
+      "link": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "totalStars": "80958",
+      "totalForks": "7586",
+      "growth": "+80958",
+      "growthValue": 80958,
+      "rank": 2
+    },
+    {
+      "name": "Alishahryar1/free-claude-code",
+      "link": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "totalStars": "76852",
+      "totalForks": "11973",
+      "growth": "+76852",
+      "growthValue": 76852,
+      "rank": 3
+    },
+    {
+      "name": "Niko1221/Strata",
+      "link": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "totalStars": "51417",
+      "totalForks": "5896",
+      "growth": "+51417",
+      "growthValue": 51417,
+      "rank": 4
+    },
+    {
+      "name": "jundot/omlx",
+      "link": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "totalStars": "24307",
+      "totalForks": "2288",
+      "growth": "+24307",
+      "growthValue": 24307,
+      "rank": 5
+    },
+    {
+      "name": "ArnasDon/wacrm",
+      "link": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "totalStars": "3058",
+      "totalForks": "7246",
+      "growth": "+3058",
+      "growthValue": 3058,
+      "rank": 6
+    },
+    {
+      "name": "figma/mcp-server-guide",
+      "link": "https://github.com/figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "language": "Python",
+      "totalStars": "2286",
+      "totalForks": "231",
+      "growth": "+2286",
+      "growthValue": 2286,
+      "rank": 7
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "link": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "",
+      "totalStars": "133978",
+      "totalForks": "14684",
+      "growth": "+1154",
+      "growthValue": 1154,
+      "rank": 8
     },
     {
       "name": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "totalStars": "339614",
-      "totalForks": "28714",
-      "growth": "+315",
-      "growthValue": 315,
-      "rank": 2
+      "totalStars": "339985",
+      "totalForks": "28797",
+      "growth": "+686",
+      "growthValue": 686,
+      "rank": 9
     },
     {
       "name": "thesysdev/openui",
       "link": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "totalStars": "17270",
-      "totalForks": "1206",
-      "growth": "+300",
-      "growthValue": 300,
-      "rank": 3
-    },
-    {
-      "name": "TauricResearch/TradingAgents",
-      "link": "https://github.com/TauricResearch/TradingAgents",
-      "description": "TradingAgents: Towards Agentic Finance Research",
-      "language": "TypeScript",
-      "totalStars": "125174",
-      "totalForks": "23933",
-      "growth": "+244",
-      "growthValue": 244,
-      "rank": 4
-    },
-    {
-      "name": "Infisical/infisical",
-      "link": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "totalStars": "31411",
-      "totalForks": "2577",
-      "growth": "+186",
-      "growthValue": 186,
-      "rank": 5
-    },
-    {
-      "name": "andrewyng/openworker",
-      "link": "https://github.com/andrewyng/openworker",
-      "description": "",
-      "language": "Python",
-      "totalStars": "20452",
-      "totalForks": "2960",
-      "growth": "+149",
-      "growthValue": 149,
-      "rank": 6
-    },
-    {
-      "name": "ravindu644/Droidspaces-OSS",
-      "link": "https://github.com/ravindu644/Droidspaces-OSS",
-      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
-      "language": "Kotlin",
-      "totalStars": "3107",
-      "totalForks": "367",
-      "growth": "+117",
-      "growthValue": 117,
-      "rank": 7
-    },
-    {
-      "name": "ChromeDevTools/chrome-devtools-mcp",
-      "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "totalStars": "60639",
-      "totalForks": "4912",
-      "growth": "+115",
-      "growthValue": 115,
-      "rank": 8
-    },
-    {
-      "name": "bitcoin/bitcoin",
-      "link": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "totalStars": "91056",
-      "totalForks": "39541",
-      "growth": "+103",
-      "growthValue": 103,
-      "rank": 9
-    },
-    {
-      "name": "cursor/plugins",
-      "link": "https://github.com/cursor/plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "totalStars": "21678",
-      "totalForks": "2636",
-      "growth": "+83",
-      "growthValue": 83,
+      "totalStars": "17656",
+      "totalForks": "1256",
+      "growth": "+686",
+      "growthValue": 686,
       "rank": 10
     }
   ],
-  "lastUpdated": "2026-12-05 02:48"
+  "lastUpdated": "2026-12-05 11:38"
 }
