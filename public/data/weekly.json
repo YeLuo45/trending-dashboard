@@ -1,36 +1,36 @@
 {
   "projects": [
     {
-      "name": "kunkundi/crossdesk",
-      "link": "https://github.com/kunkundi/crossdesk",
-      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
-      "language": "C++",
-      "totalStars": "11943",
-      "totalForks": "1327",
-      "growth": "+11943",
-      "growthValue": 11943,
-      "rank": 1
-    },
-    {
       "name": "elementalsouls/Claude-BugHunter",
       "link": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "totalStars": "35688",
-      "totalForks": "3531",
-      "growth": "+7214",
-      "growthValue": 7214,
-      "rank": 2
+      "totalStars": "35862",
+      "totalForks": "3544",
+      "growth": "+7388",
+      "growthValue": 7388,
+      "rank": 1
     },
     {
       "name": "cathrynlavery/diagram-design",
       "link": "https://github.com/cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "totalStars": "79732",
-      "totalForks": "5600",
-      "growth": "+4302",
-      "growthValue": 4302,
+      "totalStars": "79878",
+      "totalForks": "5612",
+      "growth": "+4448",
+      "growthValue": 4448,
+      "rank": 2
+    },
+    {
+      "name": "obra/superpowers",
+      "link": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "totalStars": "333860",
+      "totalForks": "29943",
+      "growth": "+4037",
+      "growthValue": 4037,
       "rank": 3
     },
     {
@@ -38,10 +38,10 @@
       "link": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
-      "totalStars": "22470",
-      "totalForks": "3117",
-      "growth": "+3868",
-      "growthValue": 3868,
+      "totalStars": "22625",
+      "totalForks": "3127",
+      "growth": "+4023",
+      "growthValue": 4023,
       "rank": 4
     },
     {
@@ -49,32 +49,32 @@
       "link": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "totalStars": "81232",
-      "totalForks": "7548",
-      "growth": "+3818",
-      "growthValue": 3818,
+      "totalStars": "81426",
+      "totalForks": "7572",
+      "growth": "+4012",
+      "growthValue": 4012,
       "rank": 5
-    },
-    {
-      "name": "obra/superpowers",
-      "link": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "totalStars": "333570",
-      "totalForks": "29912",
-      "growth": "+3747",
-      "growthValue": 3747,
-      "rank": 6
     },
     {
       "name": "stablyai/orca",
       "link": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "totalStars": "159221",
-      "totalForks": "10276",
-      "growth": "+3079",
-      "growthValue": 3079,
+      "totalStars": "160051",
+      "totalForks": "10317",
+      "growth": "+3909",
+      "growthValue": 3909,
+      "rank": 6
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "link": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "",
+      "totalStars": "135719",
+      "totalForks": "14896",
+      "growth": "+2895",
+      "growthValue": 2895,
       "rank": 7
     },
     {
@@ -82,89 +82,89 @@
       "link": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "totalStars": "16858",
-      "totalForks": "1933",
-      "growth": "+2608",
-      "growthValue": 2608,
+      "totalStars": "16953",
+      "totalForks": "1941",
+      "growth": "+2703",
+      "growthValue": 2703,
       "rank": 8
-    },
-    {
-      "name": "VoltAgent/awesome-design-md",
-      "link": "https://github.com/VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": "",
-      "totalStars": "135373",
-      "totalForks": "14866",
-      "growth": "+2549",
-      "growthValue": 2549,
-      "rank": 9
     },
     {
       "name": "thesysdev/openui",
       "link": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "totalStars": "18694",
-      "totalForks": "1360",
-      "growth": "+1724",
-      "growthValue": 1724,
-      "rank": 10
+      "totalStars": "19191",
+      "totalForks": "1418",
+      "growth": "+2221",
+      "growthValue": 2221,
+      "rank": 9
     },
     {
       "name": "cursor/plugins",
       "link": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "totalStars": "22014",
-      "totalForks": "2767",
-      "growth": "+1647",
-      "growthValue": 1647,
-      "rank": 11
+      "totalStars": "22094",
+      "totalForks": "2778",
+      "growth": "+1727",
+      "growthValue": 1727,
+      "rank": 10
     },
     {
       "name": "bitcoin/bitcoin",
       "link": "https://github.com/bitcoin/bitcoin",
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
-      "totalStars": "91420",
-      "totalForks": "39673",
-      "growth": "+467",
-      "growthValue": 467,
-      "rank": 12
+      "totalStars": "91656",
+      "totalForks": "39717",
+      "growth": "+703",
+      "growthValue": 703,
+      "rank": 11
     },
     {
       "name": "p-e-w/heretic",
       "link": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "totalStars": "45825",
-      "totalForks": "8832",
-      "growth": "+393",
-      "growthValue": 393,
-      "rank": 13
+      "totalStars": "45993",
+      "totalForks": "8921",
+      "growth": "+561",
+      "growthValue": 561,
+      "rank": 12
     },
     {
       "name": "anthropics/formal-math",
       "link": "https://github.com/anthropics/formal-math",
       "description": "",
       "language": "Lean",
-      "totalStars": "2073",
-      "totalForks": "269",
-      "growth": "+187",
-      "growthValue": 187,
-      "rank": 14
+      "totalStars": "2115",
+      "totalForks": "270",
+      "growth": "+229",
+      "growthValue": 229,
+      "rank": 13
     },
     {
       "name": "yc-software/qm",
       "link": "https://github.com/yc-software/qm",
       "description": "Multiplayer agent harness for teams",
       "language": "TypeScript",
-      "totalStars": "16387",
-      "totalForks": "2030",
-      "growth": "+144",
-      "growthValue": 144,
+      "totalStars": "16418",
+      "totalForks": "2035",
+      "growth": "+175",
+      "growthValue": 175,
+      "rank": 14
+    },
+    {
+      "name": "kunkundi/crossdesk",
+      "link": "https://github.com/kunkundi/crossdesk",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "language": "C++",
+      "totalStars": "12051",
+      "totalForks": "1339",
+      "growth": "+108",
+      "growthValue": 108,
       "rank": 15
     }
   ],
-  "lastUpdated": "2026-12-06 11:34"
+  "lastUpdated": "2026-12-06 22:17"
 }
