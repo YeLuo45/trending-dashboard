@@ -1,115 +1,115 @@
 {
   "projects": [
     {
+      "name": "avelino/awesome-go",
+      "link": "https://github.com/avelino/awesome-go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "language": "Go",
+      "totalStars": "198017",
+      "totalForks": "13836",
+      "growth": "+198017",
+      "growthValue": 198017,
+      "rank": 1
+    },
+    {
+      "name": "tt-a1i/archify",
+      "link": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "language": "JavaScript",
+      "totalStars": "104893",
+      "totalForks": "7195",
+      "growth": "+104893",
+      "growthValue": 104893,
+      "rank": 2
+    },
+    {
+      "name": "lukasz-madon/awesome-remote-job",
+      "link": "https://github.com/lukasz-madon/awesome-remote-job",
+      "description": "A curated list of awesome remote jobs and resources. Inspired byhttps://github.com/vinta/awesome-python",
+      "language": "",
+      "totalStars": "53515",
+      "totalForks": "5171",
+      "growth": "+53515",
+      "growthValue": 53515,
+      "rank": 3
+    },
+    {
+      "name": "jackwener/OpenCLI",
+      "link": "https://github.com/jackwener/OpenCLI",
+      "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+      "language": "JavaScript",
+      "totalStars": "31965",
+      "totalForks": "3150",
+      "growth": "+31965",
+      "growthValue": 31965,
+      "rank": 4
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "totalStars": "11028",
+      "totalForks": "829",
+      "growth": "+11028",
+      "growthValue": 11028,
+      "rank": 5
+    },
+    {
+      "name": "jesdga95/basalt",
+      "link": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "totalStars": "3792",
+      "totalForks": "714",
+      "growth": "+3792",
+      "growthValue": 3792,
+      "rank": 6
+    },
+    {
+      "name": "flectar/mail",
+      "link": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "language": "Rust",
+      "totalStars": "2560",
+      "totalForks": "188",
+      "growth": "+2560",
+      "growthValue": 2560,
+      "rank": 7
+    },
+    {
       "name": "Niko1221/Strata",
       "link": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "totalStars": "53648",
-      "totalForks": "6192",
-      "growth": "+1735",
-      "growthValue": 1735,
-      "rank": 1
+      "totalStars": "55496",
+      "totalForks": "6409",
+      "growth": "+1848",
+      "growthValue": 1848,
+      "rank": 8
     },
     {
       "name": "thesysdev/openui",
       "link": "https://github.com/thesysdev/openui",
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
-      "totalStars": "19191",
-      "totalForks": "1418",
-      "growth": "+1071",
-      "growthValue": 1071,
-      "rank": 2
-    },
-    {
-      "name": "andrewyng/openworker",
-      "link": "https://github.com/andrewyng/openworker",
-      "description": "",
-      "language": "Python",
-      "totalStars": "21308",
-      "totalForks": "3120",
-      "growth": "+856",
-      "growthValue": 856,
-      "rank": 3
-    },
-    {
-      "name": "debpalash/VoiceStudio",
-      "link": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "language": "Python",
-      "totalStars": "124438",
-      "totalForks": "13975",
-      "growth": "+655",
-      "growthValue": 655,
-      "rank": 4
-    },
-    {
-      "name": "Infisical/infisical",
-      "link": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "totalStars": "32534",
-      "totalForks": "2790",
-      "growth": "+630",
-      "growthValue": 630,
-      "rank": 5
+      "totalStars": "20045",
+      "totalForks": "1534",
+      "growth": "+854",
+      "growthValue": 854,
+      "rank": 9
     },
     {
       "name": "RinDig/icm-architect",
       "link": "https://github.com/RinDig/icm-architect",
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
-      "totalStars": "7185",
-      "totalForks": "634",
-      "growth": "+598",
-      "growthValue": 598,
-      "rank": 6
-    },
-    {
-      "name": "BitterSecurity/Decepticon",
-      "link": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "totalStars": "7742",
-      "totalForks": "1559",
-      "growth": "+518",
-      "growthValue": 518,
-      "rank": 7
-    },
-    {
-      "name": "unslothai/unsloth",
-      "link": "https://github.com/unslothai/unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "totalStars": "81631",
-      "totalForks": "7730",
-      "growth": "+466",
-      "growthValue": 466,
-      "rank": 8
-    },
-    {
-      "name": "bitcoin/bitcoin",
-      "link": "https://github.com/bitcoin/bitcoin",
-      "description": "Bitcoin Core integration/staging tree",
-      "language": "C++",
-      "totalStars": "91656",
-      "totalForks": "39717",
-      "growth": "+370",
-      "growthValue": 370,
-      "rank": 9
-    },
-    {
-      "name": "ChromeDevTools/chrome-devtools-mcp",
-      "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "totalStars": "61309",
-      "totalForks": "5093",
-      "growth": "+362",
-      "growthValue": 362,
+      "totalStars": "7959",
+      "totalForks": "730",
+      "growth": "+774",
+      "growthValue": 774,
       "rank": 10
     }
   ],
-  "lastUpdated": "2026-12-06 22:17"
+  "lastUpdated": "2026-12-07 12:53"
 }
