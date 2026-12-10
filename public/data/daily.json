@@ -1,102 +1,102 @@
 {
   "projects": [
     {
+      "name": "magnitudedev/magnitude",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "totalStars": "15508",
+      "totalForks": "1287",
+      "growth": "+1158",
+      "growthValue": 1158,
+      "rank": 1
+    },
+    {
       "name": "hindsightai/hindsight",
       "link": "https://github.com/hindsightai/hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
-      "totalStars": "67870",
-      "totalForks": "8120",
-      "growth": "+67870",
-      "growthValue": 67870,
-      "rank": 1
-    },
-    {
-      "name": "mksglu/context-mode",
-      "link": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "totalStars": "35287",
-      "totalForks": "2436",
-      "growth": "+35287",
-      "growthValue": 35287,
+      "totalStars": "68880",
+      "totalForks": "8277",
+      "growth": "+1010",
+      "growthValue": 1010,
       "rank": 2
-    },
-    {
-      "name": "langbot-app/LangBot",
-      "link": "https://github.com/langbot-app/LangBot",
-      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
-      "language": "Python",
-      "totalStars": "20428",
-      "totalForks": "1931",
-      "growth": "+20428",
-      "growthValue": 20428,
-      "rank": 3
-    },
-    {
-      "name": "ethanplusai/sellbird",
-      "link": "https://github.com/ethanplusai/sellbird",
-      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
-      "language": "Python",
-      "totalStars": "9531",
-      "totalForks": "1984",
-      "growth": "+9531",
-      "growthValue": 9531,
-      "rank": 4
     },
     {
       "name": "XiaomingX/ai-money-maker-handbook",
       "link": "https://github.com/XiaomingX/ai-money-maker-handbook",
       "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
       "language": "CSS",
-      "totalStars": "9500",
-      "totalForks": "882",
-      "growth": "+9500",
-      "growthValue": 9500,
-      "rank": 5
+      "totalStars": "10347",
+      "totalForks": "947",
+      "growth": "+847",
+      "growthValue": 847,
+      "rank": 3
     },
     {
       "name": "PurpleDoubleD/locally-uncensored",
       "link": "https://github.com/PurpleDoubleD/locally-uncensored",
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
-      "totalStars": "5996",
-      "totalForks": "924",
-      "growth": "+5996",
-      "growthValue": 5996,
-      "rank": 6
-    },
-    {
-      "name": "magnitudedev/magnitude",
-      "link": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "totalStars": "14350",
-      "totalForks": "1210",
-      "growth": "+1419",
-      "growthValue": 1419,
-      "rank": 7
-    },
-    {
-      "name": "ChromeDevTools/chrome-devtools-mcp",
-      "link": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "totalStars": "62775",
-      "totalForks": "5284",
-      "growth": "+587",
-      "growthValue": 587,
-      "rank": 8
+      "totalStars": "6724",
+      "totalForks": "976",
+      "growth": "+728",
+      "growthValue": 728,
+      "rank": 4
     },
     {
       "name": "BitterSecurity/Decepticon",
       "link": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "totalStars": "9655",
-      "totalForks": "1869",
-      "growth": "+525",
-      "growthValue": 525,
+      "totalStars": "10297",
+      "totalForks": "1922",
+      "growth": "+642",
+      "growthValue": 642,
+      "rank": 5
+    },
+    {
+      "name": "ethanplusai/sellbird",
+      "link": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "language": "Python",
+      "totalStars": "10104",
+      "totalForks": "2034",
+      "growth": "+573",
+      "growthValue": 573,
+      "rank": 6
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "link": "https://github.com/langbot-app/LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "totalStars": "20999",
+      "totalForks": "1972",
+      "growth": "+571",
+      "growthValue": 571,
+      "rank": 7
+    },
+    {
+      "name": "mksglu/context-mode",
+      "link": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "totalStars": "35588",
+      "totalForks": "2448",
+      "growth": "+301",
+      "growthValue": 301,
+      "rank": 8
+    },
+    {
+      "name": "unslothai/unsloth",
+      "link": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "totalStars": "83046",
+      "totalForks": "7990",
+      "growth": "+288",
+      "growthValue": 288,
       "rank": 9
     },
     {
@@ -104,12 +104,12 @@
       "link": "https://github.com/ruvnet/ruflo",
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
       "language": "TypeScript",
-      "totalStars": "83702",
-      "totalForks": "9879",
-      "growth": "+354",
-      "growthValue": 354,
+      "totalStars": "83956",
+      "totalForks": "9893",
+      "growth": "+254",
+      "growthValue": 254,
       "rank": 10
     }
   ],
-  "lastUpdated": "2026-12-09 16:15"
+  "lastUpdated": "2026-12-10 09:15"
 }
