@@ -1,115 +1,115 @@
 {
   "projects": [
     {
+      "name": "shanraisshan/claude-code-best-practice",
+      "link": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "totalStars": "71205",
+      "totalForks": "7017",
+      "growth": "+71205",
+      "growthValue": 71205,
+      "rank": 1
+    },
+    {
+      "name": "gofiber/fiber",
+      "link": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "totalStars": "40646",
+      "totalForks": "2295",
+      "growth": "+40646",
+      "growthValue": 40646,
+      "rank": 2
+    },
+    {
+      "name": "aquasecurity/trivy",
+      "link": "https://github.com/aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "totalStars": "40454",
+      "totalForks": "1061",
+      "growth": "+40454",
+      "growthValue": 40454,
+      "rank": 3
+    },
+    {
+      "name": "jamwithai/production-agentic-rag-course",
+      "link": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description": "",
+      "language": "Python",
+      "totalStars": "10867",
+      "totalForks": "2350",
+      "growth": "+10867",
+      "growthValue": 10867,
+      "rank": 4
+    },
+    {
+      "name": "vllm-project/vllm-ascend",
+      "link": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "totalStars": "3346",
+      "totalForks": "3054",
+      "growth": "+3346",
+      "growthValue": 3346,
+      "rank": 5
+    },
+    {
       "name": "BitterSecurity/Decepticon",
       "link": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "totalStars": "16963",
-      "totalForks": "3005",
-      "growth": "+1875",
-      "growthValue": 1875,
-      "rank": 1
+      "totalStars": "17809",
+      "totalForks": "3126",
+      "growth": "+2721",
+      "growthValue": 2721,
+      "rank": 6
     },
     {
       "name": "heygen-com/hyperframes",
       "link": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
-      "totalStars": "107598",
-      "totalForks": "10147",
-      "growth": "+1521",
-      "growthValue": 1521,
-      "rank": 2
+      "totalStars": "108475",
+      "totalForks": "10212",
+      "growth": "+2398",
+      "growthValue": 2398,
+      "rank": 7
     },
     {
-      "name": "twobirdsfly/Hentai-Park",
-      "link": "https://github.com/twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "language": "TypeScript",
-      "totalStars": "18089",
-      "totalForks": "2129",
-      "growth": "+1132",
-      "growthValue": 1132,
-      "rank": 3
+      "name": "Zaneris/passenger",
+      "link": "https://github.com/Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "totalStars": "1861",
+      "totalForks": "134",
+      "growth": "+1861",
+      "growthValue": 1861,
+      "rank": 8
     },
     {
       "name": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "totalStars": "348838",
-      "totalForks": "29633",
-      "growth": "+944",
-      "growthValue": 944,
-      "rank": 4
+      "totalStars": "349514",
+      "totalForks": "29681",
+      "growth": "+1620",
+      "growthValue": 1620,
+      "rank": 9
     },
     {
       "name": "horizon-rust/horizon",
       "link": "https://github.com/horizon-rust/horizon",
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
-      "totalStars": "14366",
-      "totalForks": "2581",
-      "growth": "+746",
-      "growthValue": 746,
-      "rank": 5
-    },
-    {
-      "name": "mksglu/context-mode",
-      "link": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "totalStars": "41498",
-      "totalForks": "2761",
-      "growth": "+596",
-      "growthValue": 596,
-      "rank": 6
-    },
-    {
-      "name": "obra/superpowers",
-      "link": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "totalStars": "338843",
-      "totalForks": "30235",
-      "growth": "+594",
-      "growthValue": 594,
-      "rank": 7
-    },
-    {
-      "name": "danieldaeschle/rusty-teams",
-      "link": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "totalStars": "2145",
-      "totalForks": "249",
-      "growth": "+566",
-      "growthValue": 566,
-      "rank": 8
-    },
-    {
-      "name": "NousResearch/hermes-agent",
-      "link": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "totalStars": "273290",
-      "totalForks": "62633",
-      "growth": "+554",
-      "growthValue": 554,
-      "rank": 9
-    },
-    {
-      "name": "openai/plugins",
-      "link": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "totalStars": "9417",
-      "totalForks": "1218",
-      "growth": "+463",
-      "growthValue": 463,
+      "totalStars": "14778",
+      "totalForks": "2602",
+      "growth": "+1158",
+      "growthValue": 1158,
       "rank": 10
     }
   ],
-  "lastUpdated": "2026-12-16 09:27"
+  "lastUpdated": "2026-12-16 22:31"
 }
