@@ -1,25 +1,25 @@
 {
   "projects": [
     {
-      "name": "heygen-com/hyperframes",
-      "link": "https://github.com/heygen-com/hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "language": "TypeScript",
-      "totalStars": "109249",
-      "totalForks": "10177",
-      "growth": "+774",
-      "growthValue": 774,
+      "name": "commaai/openpilot",
+      "link": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "totalStars": "65192",
+      "totalForks": "11569",
+      "growth": "+65192",
+      "growthValue": 65192,
       "rank": 1
     },
     {
-      "name": "BitterSecurity/Decepticon",
-      "link": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "name": "google-gemini/gemini-skills",
+      "link": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "totalStars": "18443",
-      "totalForks": "3161",
-      "growth": "+634",
-      "growthValue": 634,
+      "totalStars": "5861",
+      "totalForks": "636",
+      "growth": "+5861",
+      "growthValue": 5861,
       "rank": 2
     },
     {
@@ -27,65 +27,65 @@
       "link": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "totalStars": "350118",
-      "totalForks": "29694",
-      "growth": "+604",
-      "growthValue": 604,
+      "totalStars": "350679",
+      "totalForks": "29730",
+      "growth": "+1165",
+      "growthValue": 1165,
       "rank": 3
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "totalStars": "18973",
+      "totalForks": "3227",
+      "growth": "+1164",
+      "growthValue": 1164,
+      "rank": 4
     },
     {
       "name": "shanraisshan/claude-code-best-practice",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "totalStars": "71784",
-      "totalForks": "7058",
-      "growth": "+579",
-      "growthValue": 579,
-      "rank": 4
+      "totalStars": "72311",
+      "totalForks": "7094",
+      "growth": "+1106",
+      "growthValue": 1106,
+      "rank": 5
     },
     {
       "name": "openai/plugins",
       "link": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "totalStars": "10581",
-      "totalForks": "1295",
-      "growth": "+561",
-      "growthValue": 561,
-      "rank": 5
+      "totalStars": "11073",
+      "totalForks": "1327",
+      "growth": "+1053",
+      "growthValue": 1053,
+      "rank": 6
+    },
+    {
+      "name": "obra/superpowers",
+      "link": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "totalStars": "339680",
+      "totalForks": "30251",
+      "growth": "+501",
+      "growthValue": 501,
+      "rank": 7
     },
     {
       "name": "danieldaeschle/rusty-teams",
       "link": "https://github.com/danieldaeschle/rusty-teams",
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
-      "totalStars": "2819",
-      "totalForks": "303",
-      "growth": "+259",
-      "growthValue": 259,
-      "rank": 6
-    },
-    {
-      "name": "horizon-rust/horizon",
-      "link": "https://github.com/horizon-rust/horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "language": "Rust",
-      "totalStars": "15024",
-      "totalForks": "2520",
-      "growth": "+246",
-      "growthValue": 246,
-      "rank": 7
-    },
-    {
-      "name": "jamwithai/production-agentic-rag-course",
-      "link": "https://github.com/jamwithai/production-agentic-rag-course",
-      "description": "",
-      "language": "Python",
-      "totalStars": "11093",
-      "totalForks": "2371",
-      "growth": "+226",
-      "growthValue": 226,
+      "totalStars": "3001",
+      "totalForks": "321",
+      "growth": "+441",
+      "growthValue": 441,
       "rank": 8
     },
     {
@@ -93,10 +93,10 @@
       "link": "https://github.com/aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
-      "totalStars": "40633",
-      "totalForks": "1076",
-      "growth": "+179",
-      "growthValue": 179,
+      "totalStars": "40760",
+      "totalForks": "1078",
+      "growth": "+306",
+      "growthValue": 306,
       "rank": 9
     },
     {
@@ -104,12 +104,12 @@
       "link": "https://github.com/gofiber/fiber",
       "description": "⚡️ Express inspired web framework written in Go",
       "language": "Go",
-      "totalStars": "40810",
-      "totalForks": "2241",
-      "growth": "+164",
-      "growthValue": 164,
+      "totalStars": "40919",
+      "totalForks": "2249",
+      "growth": "+273",
+      "growthValue": 273,
       "rank": 10
     }
   ],
-  "lastUpdated": "2026-12-17 09:25"
+  "lastUpdated": "2026-12-17 19:36"
 }
