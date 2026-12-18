@@ -1,115 +1,115 @@
 {
   "projects": [
     {
+      "name": "php/php-src",
+      "link": "https://github.com/php/php-src",
+      "description": "The PHP Interpreter",
+      "language": "C",
+      "totalStars": "41967",
+      "totalForks": "8564",
+      "growth": "+41967",
+      "growthValue": 41967,
+      "rank": 1
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "link": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "totalStars": "10453",
+      "totalForks": "882",
+      "growth": "+10453",
+      "growthValue": 10453,
+      "rank": 2
+    },
+    {
+      "name": "unitycatalog/unitycatalog",
+      "link": "https://github.com/unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "language": "Java",
+      "totalStars": "3901",
+      "totalForks": "751",
+      "growth": "+3901",
+      "growthValue": 3901,
+      "rank": 3
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "totalStars": "3782",
+      "totalForks": "261",
+      "growth": "+3782",
+      "growthValue": 3782,
+      "rank": 4
+    },
+    {
+      "name": "NVIDIA/physicsnemo",
+      "link": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
+      "totalStars": "3771",
+      "totalForks": "890",
+      "growth": "+3771",
+      "growthValue": 3771,
+      "rank": 5
+    },
+    {
       "name": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "totalStars": "351339",
-      "totalForks": "29784",
-      "growth": "+660",
-      "growthValue": 660,
-      "rank": 1
+      "totalStars": "351895",
+      "totalForks": "29837",
+      "growth": "+1216",
+      "growthValue": 1216,
+      "rank": 6
     },
     {
       "name": "shanraisshan/claude-code-best-practice",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "totalStars": "72942",
-      "totalForks": "7120",
-      "growth": "+631",
-      "growthValue": 631,
-      "rank": 2
+      "totalStars": "73364",
+      "totalForks": "7136",
+      "growth": "+1053",
+      "growthValue": 1053,
+      "rank": 7
     },
     {
       "name": "openai/plugins",
       "link": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "totalStars": "11696",
-      "totalForks": "1382",
-      "growth": "+623",
-      "growthValue": 623,
-      "rank": 3
-    },
-    {
-      "name": "BitterSecurity/Decepticon",
-      "link": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "totalStars": "19551",
-      "totalForks": "3289",
-      "growth": "+578",
-      "growthValue": 578,
-      "rank": 4
-    },
-    {
-      "name": "google-gemini/gemini-skills",
-      "link": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "language": "Python",
-      "totalStars": "6258",
-      "totalForks": "661",
-      "growth": "+397",
-      "growthValue": 397,
-      "rank": 5
-    },
-    {
-      "name": "commaai/openpilot",
-      "link": "https://github.com/commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "language": "Python",
-      "totalStars": "65581",
-      "totalForks": "11598",
-      "growth": "+389",
-      "growthValue": 389,
-      "rank": 6
+      "totalStars": "11924",
+      "totalForks": "1399",
+      "growth": "+851",
+      "growthValue": 851,
+      "rank": 8
     },
     {
       "name": "obra/superpowers",
       "link": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "totalStars": "340048",
-      "totalForks": "30275",
-      "growth": "+368",
-      "growthValue": 368,
-      "rank": 7
-    },
-    {
-      "name": "aquasecurity/trivy",
-      "link": "https://github.com/aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "language": "Go",
-      "totalStars": "40942",
-      "totalForks": "1085",
-      "growth": "+182",
-      "growthValue": 182,
-      "rank": 8
-    },
-    {
-      "name": "danieldaeschle/rusty-teams",
-      "link": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "totalStars": "3161",
-      "totalForks": "335",
-      "growth": "+160",
-      "growthValue": 160,
+      "totalStars": "340343",
+      "totalForks": "30297",
+      "growth": "+663",
+      "growthValue": 663,
       "rank": 9
     },
     {
-      "name": "gofiber/fiber",
-      "link": "https://github.com/gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "language": "Go",
-      "totalStars": "41064",
-      "totalForks": "2254",
-      "growth": "+145",
-      "growthValue": 145,
+      "name": "google-gemini/gemini-skills",
+      "link": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "totalStars": "6504",
+      "totalForks": "673",
+      "growth": "+643",
+      "growthValue": 643,
       "rank": 10
     }
   ],
-  "lastUpdated": "2026-12-18 09:17"
+  "lastUpdated": "2026-12-18 19:34"
 }
