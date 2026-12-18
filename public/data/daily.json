@@ -1,14 +1,14 @@
 {
   "projects": [
     {
-      "name": "BitterSecurity/Decepticon",
-      "link": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "totalStars": "19164",
-      "totalForks": "3249",
-      "growth": "+191",
-      "growthValue": 191,
+      "name": "mattpocock/skills",
+      "link": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "totalStars": "351339",
+      "totalForks": "29784",
+      "growth": "+660",
+      "growthValue": 660,
       "rank": 1
     },
     {
@@ -16,100 +16,100 @@
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "totalStars": "72493",
-      "totalForks": "7099",
-      "growth": "+182",
-      "growthValue": 182,
+      "totalStars": "72942",
+      "totalForks": "7120",
+      "growth": "+631",
+      "growthValue": 631,
       "rank": 2
-    },
-    {
-      "name": "mattpocock/skills",
-      "link": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "totalStars": "350832",
-      "totalForks": "29743",
-      "growth": "+153",
-      "growthValue": 153,
-      "rank": 3
     },
     {
       "name": "openai/plugins",
       "link": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "totalStars": "11222",
-      "totalForks": "1338",
-      "growth": "+149",
-      "growthValue": 149,
-      "rank": 4
+      "totalStars": "11696",
+      "totalForks": "1382",
+      "growth": "+623",
+      "growthValue": 623,
+      "rank": 3
     },
     {
-      "name": "commaai/openpilot",
-      "link": "https://github.com/commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "name": "BitterSecurity/Decepticon",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "totalStars": "65312",
-      "totalForks": "11575",
-      "growth": "+120",
-      "growthValue": 120,
-      "rank": 5
-    },
-    {
-      "name": "obra/superpowers",
-      "link": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "totalStars": "339775",
-      "totalForks": "30256",
-      "growth": "+95",
-      "growthValue": 95,
-      "rank": 6
+      "totalStars": "19551",
+      "totalForks": "3289",
+      "growth": "+578",
+      "growthValue": 578,
+      "rank": 4
     },
     {
       "name": "google-gemini/gemini-skills",
       "link": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "totalStars": "5939",
-      "totalForks": "641",
-      "growth": "+78",
-      "growthValue": 78,
+      "totalStars": "6258",
+      "totalForks": "661",
+      "growth": "+397",
+      "growthValue": 397,
+      "rank": 5
+    },
+    {
+      "name": "commaai/openpilot",
+      "link": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "totalStars": "65581",
+      "totalForks": "11598",
+      "growth": "+389",
+      "growthValue": 389,
+      "rank": 6
+    },
+    {
+      "name": "obra/superpowers",
+      "link": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "totalStars": "340048",
+      "totalForks": "30275",
+      "growth": "+368",
+      "growthValue": 368,
       "rank": 7
-    },
-    {
-      "name": "danieldaeschle/rusty-teams",
-      "link": "https://github.com/danieldaeschle/rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "totalStars": "3055",
-      "totalForks": "325",
-      "growth": "+54",
-      "growthValue": 54,
-      "rank": 8
-    },
-    {
-      "name": "gofiber/fiber",
-      "link": "https://github.com/gofiber/fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "language": "Go",
-      "totalStars": "40969",
-      "totalForks": "2250",
-      "growth": "+50",
-      "growthValue": 50,
-      "rank": 9
     },
     {
       "name": "aquasecurity/trivy",
       "link": "https://github.com/aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
-      "totalStars": "40804",
-      "totalForks": "1081",
-      "growth": "+44",
-      "growthValue": 44,
+      "totalStars": "40942",
+      "totalForks": "1085",
+      "growth": "+182",
+      "growthValue": 182,
+      "rank": 8
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "link": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "totalStars": "3161",
+      "totalForks": "335",
+      "growth": "+160",
+      "growthValue": 160,
+      "rank": 9
+    },
+    {
+      "name": "gofiber/fiber",
+      "link": "https://github.com/gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "totalStars": "41064",
+      "totalForks": "2254",
+      "growth": "+145",
+      "growthValue": 145,
       "rank": 10
     }
   ],
-  "lastUpdated": "2026-12-18 00:18"
+  "lastUpdated": "2026-12-18 09:17"
 }
