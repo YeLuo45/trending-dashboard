@@ -1,80 +1,80 @@
 {
   "projects": [
     {
-      "name": "php/php-src",
-      "link": "https://github.com/php/php-src",
-      "description": "The PHP Interpreter",
-      "language": "C",
-      "totalStars": "41967",
-      "totalForks": "8564",
-      "growth": "+41967",
-      "growthValue": 41967,
-      "rank": 1
-    },
-    {
-      "name": "fastrepl/anarlog",
-      "link": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "totalStars": "10453",
-      "totalForks": "882",
-      "growth": "+10453",
-      "growthValue": 10453,
-      "rank": 2
-    },
-    {
-      "name": "unitycatalog/unitycatalog",
-      "link": "https://github.com/unitycatalog/unitycatalog",
-      "description": "Open, Multi-modal Catalog for Data & AI",
-      "language": "Java",
-      "totalStars": "3901",
-      "totalForks": "751",
-      "growth": "+3901",
-      "growthValue": 3901,
-      "rank": 3
-    },
-    {
       "name": "Leonxlnx/cinetic",
       "link": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "totalStars": "3782",
-      "totalForks": "261",
-      "growth": "+3782",
-      "growthValue": 3782,
-      "rank": 4
-    },
-    {
-      "name": "NVIDIA/physicsnemo",
-      "link": "https://github.com/NVIDIA/physicsnemo",
-      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "language": "Python",
-      "totalStars": "3771",
-      "totalForks": "890",
-      "growth": "+3771",
-      "growthValue": 3771,
-      "rank": 5
-    },
-    {
-      "name": "mattpocock/skills",
-      "link": "https://github.com/mattpocock/skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "totalStars": "351895",
-      "totalForks": "29837",
-      "growth": "+1216",
-      "growthValue": 1216,
-      "rank": 6
+      "totalStars": "3995",
+      "totalForks": "274",
+      "growth": "+213",
+      "growthValue": 213,
+      "rank": 1
     },
     {
       "name": "shanraisshan/claude-code-best-practice",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "totalStars": "73364",
-      "totalForks": "7136",
-      "growth": "+1053",
-      "growthValue": 1053,
+      "totalStars": "73554",
+      "totalForks": "7144",
+      "growth": "+190",
+      "growthValue": 190,
+      "rank": 2
+    },
+    {
+      "name": "mattpocock/skills",
+      "link": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "totalStars": "352028",
+      "totalForks": "29848",
+      "growth": "+133",
+      "growthValue": 133,
+      "rank": 3
+    },
+    {
+      "name": "unitycatalog/unitycatalog",
+      "link": "https://github.com/unitycatalog/unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "language": "Java",
+      "totalStars": "4006",
+      "totalForks": "753",
+      "growth": "+105",
+      "growthValue": 105,
+      "rank": 4
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "link": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "totalStars": "10552",
+      "totalForks": "884",
+      "growth": "+99",
+      "growthValue": 99,
+      "rank": 5
+    },
+    {
+      "name": "obra/superpowers",
+      "link": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "totalStars": "340427",
+      "totalForks": "30301",
+      "growth": "+84",
+      "growthValue": 84,
+      "rank": 6
+    },
+    {
+      "name": "commaai/openpilot",
+      "link": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "totalStars": "65833",
+      "totalForks": "11615",
+      "growth": "+72",
+      "growthValue": 72,
       "rank": 7
     },
     {
@@ -82,34 +82,34 @@
       "link": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "totalStars": "11924",
-      "totalForks": "1399",
-      "growth": "+851",
-      "growthValue": 851,
+      "totalStars": "11994",
+      "totalForks": "1402",
+      "growth": "+70",
+      "growthValue": 70,
       "rank": 8
-    },
-    {
-      "name": "obra/superpowers",
-      "link": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "totalStars": "340343",
-      "totalForks": "30297",
-      "growth": "+663",
-      "growthValue": 663,
-      "rank": 9
     },
     {
       "name": "google-gemini/gemini-skills",
       "link": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "totalStars": "6504",
-      "totalForks": "673",
-      "growth": "+643",
-      "growthValue": 643,
+      "totalStars": "6568",
+      "totalForks": "677",
+      "growth": "+64",
+      "growthValue": 64,
+      "rank": 9
+    },
+    {
+      "name": "NVIDIA/physicsnemo",
+      "link": "https://github.com/NVIDIA/physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
+      "totalStars": "3811",
+      "totalForks": "892",
+      "growth": "+40",
+      "growthValue": 40,
       "rank": 10
     }
   ],
-  "lastUpdated": "2026-12-18 19:34"
+  "lastUpdated": "2026-12-19 00:11"
 }
