@@ -1,115 +1,115 @@
 {
   "projects": [
     {
+      "name": "immich-app/immich",
+      "link": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "totalStars": "122046",
+      "totalForks": "7943",
+      "growth": "+122046",
+      "growthValue": 122046,
+      "rank": 1
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "link": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "totalStars": "51906",
+      "totalForks": "7582",
+      "growth": "+51906",
+      "growthValue": 51906,
+      "rank": 2
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "link": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "totalStars": "40422",
+      "totalForks": "6559",
+      "growth": "+40422",
+      "growthValue": 40422,
+      "rank": 3
+    },
+    {
+      "name": "antirez/ds4",
+      "link": "https://github.com/antirez/ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "totalStars": "24782",
+      "totalForks": "2445",
+      "growth": "+24782",
+      "growthValue": 24782,
+      "rank": 4
+    },
+    {
+      "name": "0x4m4/hexstrike-ai",
+      "link": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "totalStars": "15501",
+      "totalForks": "3247",
+      "growth": "+15501",
+      "growthValue": 15501,
+      "rank": 5
+    },
+    {
+      "name": "seemoo-lab/openhaystack",
+      "link": "https://github.com/seemoo-lab/openhaystack",
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "language": "Swift",
+      "totalStars": "14790",
+      "totalForks": "746",
+      "growth": "+14790",
+      "growthValue": 14790,
+      "rank": 6
+    },
+    {
+      "name": "google/GNM",
+      "link": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "totalStars": "2511",
+      "totalForks": "262",
+      "growth": "+2511",
+      "growthValue": 2511,
+      "rank": 7
+    },
+    {
       "name": "Leonxlnx/cinetic",
       "link": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "totalStars": "4427",
-      "totalForks": "298",
-      "growth": "+645",
-      "growthValue": 645,
-      "rank": 1
+      "totalStars": "4801",
+      "totalForks": "310",
+      "growth": "+1019",
+      "growthValue": 1019,
+      "rank": 8
     },
     {
       "name": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "totalStars": "352411",
-      "totalForks": "29887",
-      "growth": "+516",
-      "growthValue": 516,
-      "rank": 2
-    },
-    {
-      "name": "shanraisshan/claude-code-best-practice",
-      "link": "https://github.com/shanraisshan/claude-code-best-practice",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "language": "HTML",
-      "totalStars": "73845",
-      "totalForks": "7162",
-      "growth": "+481",
-      "growthValue": 481,
-      "rank": 3
+      "totalStars": "352710",
+      "totalForks": "29915",
+      "growth": "+815",
+      "growthValue": 815,
+      "rank": 9
     },
     {
       "name": "fastrepl/anarlog",
       "link": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "totalStars": "10746",
-      "totalForks": "891",
-      "growth": "+293",
-      "growthValue": 293,
-      "rank": 4
-    },
-    {
-      "name": "obra/superpowers",
-      "link": "https://github.com/obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "totalStars": "340604",
-      "totalForks": "30314",
-      "growth": "+261",
-      "growthValue": 261,
-      "rank": 5
-    },
-    {
-      "name": "unitycatalog/unitycatalog",
-      "link": "https://github.com/unitycatalog/unitycatalog",
-      "description": "Open, Multi-modal Catalog for Data & AI",
-      "language": "Java",
-      "totalStars": "4141",
-      "totalForks": "763",
-      "growth": "+240",
-      "growthValue": 240,
-      "rank": 6
-    },
-    {
-      "name": "google-gemini/gemini-skills",
-      "link": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "language": "Python",
-      "totalStars": "6726",
-      "totalForks": "686",
-      "growth": "+222",
-      "growthValue": 222,
-      "rank": 7
-    },
-    {
-      "name": "openai/plugins",
-      "link": "https://github.com/openai/plugins",
-      "description": "OpenAI Plugins",
-      "language": "JavaScript",
-      "totalStars": "12142",
-      "totalForks": "1426",
-      "growth": "+218",
-      "growthValue": 218,
-      "rank": 8
-    },
-    {
-      "name": "commaai/openpilot",
-      "link": "https://github.com/commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "language": "Python",
-      "totalStars": "65948",
-      "totalForks": "11628",
-      "growth": "+187",
-      "growthValue": 187,
-      "rank": 9
-    },
-    {
-      "name": "NVIDIA/physicsnemo",
-      "link": "https://github.com/NVIDIA/physicsnemo",
-      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-      "language": "Python",
-      "totalStars": "3910",
-      "totalForks": "896",
-      "growth": "+139",
-      "growthValue": 139,
+      "totalStars": "10885",
+      "totalForks": "894",
+      "growth": "+432",
+      "growthValue": 432,
       "rank": 10
     }
   ],
-  "lastUpdated": "2026-12-19 08:58"
+  "lastUpdated": "2026-12-19 14:56"
 }
