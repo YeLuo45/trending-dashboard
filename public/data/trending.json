@@ -1,126 +1,126 @@
 {
   "daily": [
     {
+      "name": "affaan-m/ECC",
+      "link": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "totalStars": "326262",
+      "totalForks": "47648",
+      "growth": "+326262",
+      "growthValue": 326262,
+      "rank": 1
+    },
+    {
+      "name": "ZhuLinsen/daily_stock_analysis",
+      "link": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "language": "Python",
+      "totalStars": "78097",
+      "totalForks": "60255",
+      "growth": "+78097",
+      "growthValue": 78097,
+      "rank": 2
+    },
+    {
+      "name": "NVIDIA/garak",
+      "link": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "totalStars": "11816",
+      "totalForks": "1816",
+      "growth": "+11816",
+      "growthValue": 11816,
+      "rank": 3
+    },
+    {
+      "name": "deepseek-ai/3FS",
+      "link": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "totalStars": "11556",
+      "totalForks": "1265",
+      "growth": "+11556",
+      "growthValue": 11556,
+      "rank": 4
+    },
+    {
+      "name": "scenario-labs/skills",
+      "link": "https://github.com/scenario-labs/skills",
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "language": "Python",
+      "totalStars": "5619",
+      "totalForks": "541",
+      "growth": "+5619",
+      "growthValue": 5619,
+      "rank": 5
+    },
+    {
       "name": "google/GNM",
       "link": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
-      "totalStars": "5178",
-      "totalForks": "449",
-      "growth": "+1250",
-      "growthValue": 1250,
-      "rank": 1
+      "totalStars": "6462",
+      "totalForks": "574",
+      "growth": "+2534",
+      "growthValue": 2534,
+      "rank": 6
     },
     {
       "name": "Leonxlnx/cinetic",
       "link": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "totalStars": "7750",
-      "totalForks": "504",
-      "growth": "+1211",
-      "growthValue": 1211,
-      "rank": 2
+      "totalStars": "8707",
+      "totalForks": "565",
+      "growth": "+2168",
+      "growthValue": 2168,
+      "rank": 7
     },
     {
       "name": "debpalash/VoiceStudio",
       "link": "https://github.com/debpalash/VoiceStudio",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
-      "totalStars": "132235",
-      "totalForks": "14874",
-      "growth": "+1080",
-      "growthValue": 1080,
-      "rank": 3
+      "totalStars": "133032",
+      "totalForks": "14956",
+      "growth": "+1877",
+      "growthValue": 1877,
+      "rank": 8
+    },
+    {
+      "name": "HuskerMinion/techo5",
+      "link": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "language": "Go",
+      "totalStars": "1688",
+      "totalForks": "225",
+      "growth": "+1688",
+      "growthValue": 1688,
+      "rank": 9
     },
     {
       "name": "openhackai/OpenHack",
       "link": "https://github.com/openhackai/OpenHack",
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
-      "totalStars": "3437",
-      "totalForks": "590",
-      "growth": "+720",
-      "growthValue": 720,
-      "rank": 4
-    },
-    {
-      "name": "google-research/harness2",
-      "link": "https://github.com/google-research/harness2",
-      "description": "",
-      "language": "Python",
-      "totalStars": "31412",
-      "totalForks": "3117",
-      "growth": "+647",
-      "growthValue": 647,
-      "rank": 5
-    },
-    {
-      "name": "fastrepl/anarlog",
-      "link": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "totalStars": "12084",
-      "totalForks": "948",
-      "growth": "+521",
-      "growthValue": 521,
-      "rank": 6
-    },
-    {
-      "name": "immich-app/immich",
-      "link": "https://github.com/immich-app/immich",
-      "description": "High performance self-hosted photo and video management solution.",
-      "language": "TypeScript",
-      "totalStars": "123318",
-      "totalForks": "8003",
-      "growth": "+490",
-      "growthValue": 490,
-      "rank": 7
-    },
-    {
-      "name": "sickn33/agentic-awesome-skills",
-      "link": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "totalStars": "53109",
-      "totalForks": "7662",
-      "growth": "+467",
-      "growthValue": 467,
-      "rank": 8
-    },
-    {
-      "name": "ag-ui-protocol/ag-ui",
-      "link": "https://github.com/ag-ui-protocol/ag-ui",
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "language": "TypeScript",
-      "totalStars": "23603",
-      "totalForks": "2076",
-      "growth": "+350",
-      "growthValue": 350,
-      "rank": 9
-    },
-    {
-      "name": "SnailSploit/Claude-Red",
-      "link": "https://github.com/SnailSploit/Claude-Red",
-      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-      "language": "Python",
-      "totalStars": "13194",
-      "totalForks": "1859",
-      "growth": "+350",
-      "growthValue": 350,
+      "totalStars": "3995",
+      "totalForks": "656",
+      "growth": "+1278",
+      "growthValue": 1278,
       "rank": 10
     }
   ],
   "weekly": [
     {
-      "name": "stablyai/orca",
-      "link": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "language": "TypeScript",
-      "totalStars": "200773",
-      "totalForks": "13013",
-      "growth": "+18207",
-      "growthValue": 18207,
+      "name": "deepseek-ai/3FS",
+      "link": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "totalStars": "11556",
+      "totalForks": "1265",
+      "growth": "+11556",
+      "growthValue": 11556,
       "rank": 1
     },
     {
@@ -128,10 +128,10 @@
       "link": "https://github.com/twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "totalStars": "22661",
-      "totalForks": "2256",
-      "growth": "+7898",
-      "growthValue": 7898,
+      "totalStars": "23558",
+      "totalForks": "2313",
+      "growth": "+8795",
+      "growthValue": 8795,
       "rank": 2
     },
     {
@@ -139,10 +139,10 @@
       "link": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "totalStars": "21374",
-      "totalForks": "3596",
-      "growth": "+7833",
-      "growthValue": 7833,
+      "totalStars": "21798",
+      "totalForks": "3657",
+      "growth": "+8257",
+      "growthValue": 8257,
       "rank": 3
     },
     {
@@ -150,10 +150,10 @@
       "link": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "totalStars": "354202",
-      "totalForks": "30020",
-      "growth": "+6308",
-      "growthValue": 6308,
+      "totalStars": "354594",
+      "totalForks": "30018",
+      "growth": "+6700",
+      "growthValue": 6700,
       "rank": 4
     },
     {
@@ -161,32 +161,32 @@
       "link": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "totalStars": "30187",
-      "totalForks": "1005",
-      "growth": "+4235",
-      "growthValue": 4235,
+      "totalStars": "30908",
+      "totalForks": "1026",
+      "growth": "+4956",
+      "growthValue": 4956,
       "rank": 5
-    },
-    {
-      "name": "magnitudedev/magnitude",
-      "link": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "totalStars": "23576",
-      "totalForks": "1985",
-      "growth": "+4076",
-      "growthValue": 4076,
-      "rank": 6
     },
     {
       "name": "Leonxlnx/cinetic",
       "link": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "totalStars": "7750",
-      "totalForks": "504",
-      "growth": "+3968",
-      "growthValue": 3968,
+      "totalStars": "8707",
+      "totalForks": "565",
+      "growth": "+4925",
+      "growthValue": 4925,
+      "rank": 6
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "totalStars": "23847",
+      "totalForks": "2002",
+      "growth": "+4347",
+      "growthValue": 4347,
       "rank": 7
     },
     {
@@ -194,10 +194,10 @@
       "link": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "totalStars": "12538",
-      "totalForks": "1470",
-      "growth": "+3584",
-      "growthValue": 3584,
+      "totalStars": "12611",
+      "totalForks": "1476",
+      "growth": "+3657",
+      "growthValue": 3657,
       "rank": 8
     },
     {
@@ -205,43 +205,43 @@
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "totalStars": "74598",
-      "totalForks": "7221",
-      "growth": "+3393",
-      "growthValue": 3393,
+      "totalStars": "74818",
+      "totalForks": "7242",
+      "growth": "+3613",
+      "growthValue": 3613,
       "rank": 9
-    },
-    {
-      "name": "mksglu/context-mode",
-      "link": "https://github.com/mksglu/context-mode",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "language": "JavaScript",
-      "totalStars": "43493",
-      "totalForks": "2867",
-      "growth": "+3355",
-      "growthValue": 3355,
-      "rank": 10
     },
     {
       "name": "NousResearch/hermes-agent",
       "link": "https://github.com/NousResearch/hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "totalStars": "275040",
-      "totalForks": "62879",
-      "growth": "+2868",
-      "growthValue": 2868,
+      "totalStars": "275196",
+      "totalForks": "62935",
+      "growth": "+3024",
+      "growthValue": 3024,
+      "rank": 10
+    },
+    {
+      "name": "horizon-rust/horizon",
+      "link": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "totalStars": "15569",
+      "totalForks": "2619",
+      "growth": "+2891",
+      "growthValue": 2891,
       "rank": 11
     },
     {
-      "name": "langbot-app/LangBot",
-      "link": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "language": "Python",
-      "totalStars": "26477",
-      "totalForks": "2479",
-      "growth": "+1754",
-      "growthValue": 1754,
+      "name": "fastrepl/anarlog",
+      "link": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "totalStars": "12475",
+      "totalForks": "968",
+      "growth": "+2022",
+      "growthValue": 2022,
       "rank": 12
     },
     {
@@ -249,33 +249,11 @@
       "link": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "totalStars": "7526",
-      "totalForks": "745",
-      "growth": "+1665",
-      "growthValue": 1665,
+      "totalStars": "7599",
+      "totalForks": "751",
+      "growth": "+1738",
+      "growthValue": 1738,
       "rank": 13
-    },
-    {
-      "name": "shiyu-coder/Kronos",
-      "link": "https://github.com/shiyu-coder/Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "language": "Python",
-      "totalStars": "50440",
-      "totalForks": "8276",
-      "growth": "+1377",
-      "growthValue": 1377,
-      "rank": 14
-    },
-    {
-      "name": "abhinavxd/libredesk",
-      "link": "https://github.com/abhinavxd/libredesk",
-      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "language": "Go",
-      "totalStars": "5654",
-      "totalForks": "524",
-      "growth": "+831",
-      "growthValue": 831,
-      "rank": 15
     }
   ],
   "monthly": [
@@ -284,10 +262,10 @@
       "link": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "totalStars": "200773",
-      "totalForks": "13013",
-      "growth": "+44631",
-      "growthValue": 44631,
+      "totalStars": "201889",
+      "totalForks": "13092",
+      "growth": "+45747",
+      "growthValue": 45747,
       "rank": 1
     },
     {
@@ -295,10 +273,10 @@
       "link": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "totalStars": "107064",
-      "totalForks": "17863",
-      "growth": "+37717",
-      "growthValue": 37717,
+      "totalStars": "107686",
+      "totalForks": "17940",
+      "growth": "+38339",
+      "growthValue": 38339,
       "rank": 2
     },
     {
@@ -306,10 +284,10 @@
       "link": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "totalStars": "40054",
-      "totalForks": "3674",
-      "growth": "+24252",
-      "growthValue": 24252,
+      "totalStars": "40164",
+      "totalForks": "3500",
+      "growth": "+24362",
+      "growthValue": 24362,
       "rank": 3
     },
     {
@@ -317,10 +295,10 @@
       "link": "https://github.com/obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "totalStars": "341533",
-      "totalForks": "30385",
-      "growth": "+17910",
-      "growthValue": 17910,
+      "totalStars": "341808",
+      "totalForks": "30291",
+      "growth": "+18185",
+      "growthValue": 18185,
       "rank": 4
     },
     {
@@ -328,10 +306,10 @@
       "link": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "totalStars": "86316",
-      "totalForks": "7830",
-      "growth": "+14409",
-      "growthValue": 14409,
+      "totalStars": "86479",
+      "totalForks": "7693",
+      "growth": "+14572",
+      "growthValue": 14572,
       "rank": 5
     },
     {
@@ -339,10 +317,10 @@
       "link": "https://github.com/HKUDS/CLI-Anything",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
       "language": "Python",
-      "totalStars": "75085",
-      "totalForks": "6887",
-      "growth": "+13101",
-      "growthValue": 13101,
+      "totalStars": "75176",
+      "totalForks": "6790",
+      "growth": "+13192",
+      "growthValue": 13192,
       "rank": 6
     },
     {
@@ -350,10 +328,10 @@
       "link": "https://github.com/anthropics/skills",
       "description": "Public repository for Agent Skills",
       "language": "Python",
-      "totalStars": "210386",
-      "totalForks": "24626",
-      "growth": "+11959",
-      "growthValue": 11959,
+      "totalStars": "210556",
+      "totalForks": "24589",
+      "growth": "+12129",
+      "growthValue": 12129,
       "rank": 7
     },
     {
@@ -361,10 +339,10 @@
       "link": "https://github.com/BaaRai/ARTEX",
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
-      "totalStars": "48167",
-      "totalForks": "17390",
-      "growth": "+11054",
-      "growthValue": 11054,
+      "totalStars": "48698",
+      "totalForks": "17543",
+      "growth": "+11585",
+      "growthValue": 11585,
       "rank": 8
     },
     {
@@ -372,10 +350,10 @@
       "link": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
-      "totalStars": "143512",
-      "totalForks": "15449",
-      "growth": "+10688",
-      "growthValue": 10688,
+      "totalStars": "143793",
+      "totalForks": "15464",
+      "growth": "+10969",
+      "growthValue": 10969,
       "rank": 9
     },
     {
@@ -383,10 +361,10 @@
       "link": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "totalStars": "18243",
-      "totalForks": "1385",
-      "growth": "+9022",
-      "growthValue": 9022,
+      "totalStars": "18376",
+      "totalForks": "1382",
+      "growth": "+9155",
+      "growthValue": 9155,
       "rank": 10
     },
     {
@@ -394,10 +372,10 @@
       "link": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "totalStars": "26800",
-      "totalForks": "3071",
-      "growth": "+8736",
-      "growthValue": 8736,
+      "totalStars": "26912",
+      "totalForks": "2931",
+      "growth": "+8848",
+      "growthValue": 8848,
       "rank": 11
     },
     {
@@ -405,10 +383,10 @@
       "link": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "totalStars": "43493",
-      "totalForks": "2867",
-      "growth": "+8206",
-      "growthValue": 8206,
+      "totalStars": "43659",
+      "totalForks": "2878",
+      "growth": "+8372",
+      "growthValue": 8372,
       "rank": 12
     },
     {
@@ -416,10 +394,10 @@
       "link": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "totalStars": "18609",
-      "totalForks": "1813",
-      "growth": "+7244",
-      "growthValue": 7244,
+      "totalStars": "18652",
+      "totalForks": "1658",
+      "growth": "+7287",
+      "growthValue": 7287,
       "rank": 13
     },
     {
@@ -427,10 +405,10 @@
       "link": "https://github.com/p-e-w/heretic",
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
-      "totalStars": "49131",
-      "totalForks": "10941",
-      "growth": "+3699",
-      "growthValue": 3699,
+      "totalStars": "49460",
+      "totalForks": "11083",
+      "growth": "+4028",
+      "growthValue": 4028,
       "rank": 14
     },
     {
@@ -438,33 +416,44 @@
       "link": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "totalStars": "12538",
-      "totalForks": "1470",
-      "growth": "+3584",
-      "growthValue": 3584,
+      "totalStars": "12611",
+      "totalForks": "1476",
+      "growth": "+3657",
+      "growthValue": 3657,
       "rank": 15
+    },
+    {
+      "name": "lemomo-ai/lemo-opuscar",
+      "link": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "language": "JavaScript",
+      "totalStars": "31649",
+      "totalForks": "4239",
+      "growth": "+3548",
+      "growthValue": 3548,
+      "rank": 16
     },
     {
       "name": "LadybirdBrowser/ladybird",
       "link": "https://github.com/LadybirdBrowser/ladybird",
       "description": "Truly independent web browser",
       "language": "Rust",
-      "totalStars": "72532",
-      "totalForks": "3499",
-      "growth": "+2127",
-      "growthValue": 2127,
-      "rank": 16
+      "totalStars": "72587",
+      "totalForks": "3500",
+      "growth": "+2182",
+      "growthValue": 2182,
+      "rank": 17
     },
     {
       "name": "MengTo/Skills",
       "link": "https://github.com/MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
-      "totalStars": "11910",
-      "totalForks": "1328",
-      "growth": "+1273",
-      "growthValue": 1273,
-      "rank": 17
+      "totalStars": "12337",
+      "totalForks": "1353",
+      "growth": "+1700",
+      "growthValue": 1700,
+      "rank": 18
     }
   ],
   "stars_history": {
@@ -607,7 +596,7 @@
       "2026-12-18": 340343,
       "2026-12-19": 340889,
       "2026-12-20": 341251,
-      "2026-12-21": 341533
+      "2026-12-21": 341808
     },
     "yikart/AiToEarn": {
       "2026-05-13": 12446,
@@ -808,7 +797,7 @@
       "2026-12-18": 351895,
       "2026-12-19": 353041,
       "2026-12-20": 353717,
-      "2026-12-21": 354202
+      "2026-12-21": 354594
     },
     "ArthurBrussee/brush": {
       "2026-05-13": 4234
@@ -1244,7 +1233,7 @@
       "2026-12-18": 274209,
       "2026-12-19": 274582,
       "2026-12-20": 274816,
-      "2026-12-21": 275040
+      "2026-12-21": 275196
     },
     "ComposioHQ/awesome-codex-skills": {
       "2026-05-13": 8961,
@@ -1557,7 +1546,7 @@
       "2026-12-18": 209371,
       "2026-12-19": 209886,
       "2026-12-20": 210171,
-      "2026-12-21": 210386
+      "2026-12-21": 210556
     },
     "czlonkowski/n8n-mcp": {
       "2026-05-15": 20861,
@@ -1770,7 +1759,7 @@
       "2026-12-18": 74580,
       "2026-12-19": 74779,
       "2026-12-20": 74951,
-      "2026-12-21": 75085
+      "2026-12-21": 75176
     },
     "calcom/cal.diy": {
       "2026-05-17": 43218,
@@ -4186,7 +4175,7 @@
       "2026-12-18": 85617,
       "2026-12-19": 85902,
       "2026-12-20": 86126,
-      "2026-12-21": 86316
+      "2026-12-21": 86479
     },
     "apple/container": {
       "2026-06-15": 37435,
@@ -4362,7 +4351,7 @@
       "2026-12-18": 11924,
       "2026-12-19": 12265,
       "2026-12-20": 12415,
-      "2026-12-21": 12538
+      "2026-12-21": 12611
     },
     "mattermost/mattermost": {
       "2026-06-15": 37897,
@@ -4956,7 +4945,7 @@
       "2026-12-18": 26181,
       "2026-12-19": 26425,
       "2026-12-20": 26629,
-      "2026-12-21": 26800
+      "2026-12-21": 26912
     },
     "rmyndharis/OpenWA": {
       "2026-06-16": 9056,
@@ -5476,7 +5465,7 @@
       "2026-08-25": 18556,
       "2026-08-26": 18593,
       "2026-12-20": 22970,
-      "2026-12-21": 23263
+      "2026-12-21": 23405
     },
     "ZhuLinsen/daily_stock_analysis": {
       "2026-06-21": 44349,
@@ -5515,7 +5504,8 @@
       "2026-12-05": 76153,
       "2026-12-06": 76400,
       "2026-12-07": 76556,
-      "2026-12-08": 76870
+      "2026-12-08": 76870,
+      "2026-12-21": 78097
     },
     "bytedance/deer-flow": {
       "2026-06-21": 72521,
@@ -5873,7 +5863,7 @@
       "2026-12-18": 73364,
       "2026-12-19": 74081,
       "2026-12-20": 74371,
-      "2026-12-21": 74598
+      "2026-12-21": 74818
     },
     "revfactory/harness": {
       "2026-06-23": 7421,
@@ -5962,7 +5952,8 @@
       "2026-11-04": 296815,
       "2026-11-17": 305443,
       "2026-11-18": 306442,
-      "2026-11-19": 306899
+      "2026-11-19": 306899,
+      "2026-12-21": 326262
     },
     "stablyai/orca": {
       "2026-06-23": 6297,
@@ -6068,7 +6059,7 @@
       "2026-12-18": 194243,
       "2026-12-19": 196643,
       "2026-12-20": 198567,
-      "2026-12-21": 200773
+      "2026-12-21": 201889
     },
     "run-llama/liteparse": {
       "2026-06-23": 10801,
@@ -6539,7 +6530,8 @@
       "2026-08-07": 30235,
       "2026-08-08": 30294,
       "2026-12-19": 40681,
-      "2026-12-20": 40902
+      "2026-12-20": 40902,
+      "2026-12-21": 41646
     },
     "keycloak/keycloak": {
       "2026-06-27": 35243,
@@ -7656,7 +7648,7 @@
       "2026-12-18": 142411,
       "2026-12-19": 142876,
       "2026-12-20": 143230,
-      "2026-12-21": 143512
+      "2026-12-21": 143793
     },
     "anthropics/claude-cookbooks": {
       "2026-07-09": 47109,
@@ -7822,7 +7814,7 @@
       "2026-12-18": 18423,
       "2026-12-19": 18498,
       "2026-12-20": 18563,
-      "2026-12-21": 18609
+      "2026-12-21": 18652
     },
     "hashicorp/terraform": {
       "2026-07-10": 49141,
@@ -8157,7 +8149,7 @@
       "2026-12-18": 104765,
       "2026-12-19": 105791,
       "2026-12-20": 106489,
-      "2026-12-21": 107064
+      "2026-12-21": 107686
     },
     "virattt/ai-hedge-fund": {
       "2026-07-12": 61361,
@@ -9968,7 +9960,7 @@
       "2026-12-18": 72203,
       "2026-12-19": 72354,
       "2026-12-20": 72450,
-      "2026-12-21": 72532
+      "2026-12-21": 72587
     },
     "litu54/DevOps-Interview-Guide": {
       "2026-08-08": 685,
@@ -11348,7 +11340,7 @@
       "2026-12-18": 47769,
       "2026-12-19": 47972,
       "2026-12-20": 48704,
-      "2026-12-21": 49131
+      "2026-12-21": 49460
     },
     "bigskysoftware/htmx": {
       "2026-08-29": 49106,
@@ -11611,7 +11603,7 @@
       "2026-11-15": 110953,
       "2026-12-06": 124438,
       "2026-12-20": 131155,
-      "2026-12-21": 132235
+      "2026-12-21": 133032
     },
     "averygan/reclip": {
       "2026-09-01": 7618,
@@ -11729,7 +11721,7 @@
       "2026-12-18": 22223,
       "2026-12-19": 22929,
       "2026-12-20": 23290,
-      "2026-12-21": 23576
+      "2026-12-21": 23847
     },
     "f/prompts.chat": {
       "2026-09-03": 168954,
@@ -11903,7 +11895,7 @@
       "2026-12-18": 42459,
       "2026-12-19": 42890,
       "2026-12-20": 43160,
-      "2026-12-21": 43493
+      "2026-12-21": 43659
     },
     "jo-inc/camofox-browser": {
       "2026-09-07": 9651,
@@ -13597,7 +13589,8 @@
     "scenario-labs/skills": {
       "2026-11-04": 2349,
       "2026-11-05": 2986,
-      "2026-11-06": 3324
+      "2026-11-06": 3324,
+      "2026-12-21": 5619
     },
     "lz4/lz4": {
       "2026-11-05": 12341,
@@ -14071,7 +14064,7 @@
       "2026-12-18": 39431,
       "2026-12-19": 39706,
       "2026-12-20": 39889,
-      "2026-12-21": 40054
+      "2026-12-21": 40164
     },
     "NVIDIA/SkillEvaluator": {
       "2026-11-15": 1544,
@@ -14136,7 +14129,7 @@
       "2026-12-18": 17669,
       "2026-12-19": 17901,
       "2026-12-20": 18093,
-      "2026-12-21": 18243
+      "2026-12-21": 18376
     },
     "astral-sh/uv": {
       "2026-11-18": 92207,
@@ -14419,7 +14412,7 @@
       "2026-12-18": 19865,
       "2026-12-19": 20560,
       "2026-12-20": 20979,
-      "2026-12-21": 21374
+      "2026-12-21": 21798
     },
     "Niko1221/Strata": {
       "2026-12-05": 51913,
@@ -14623,12 +14616,13 @@
       "2026-12-18": 45997,
       "2026-12-19": 46843,
       "2026-12-20": 47507,
-      "2026-12-21": 48167
+      "2026-12-21": 48698
     },
     "lemomo-ai/lemo-opuscar": {
       "2026-12-11": 28101,
       "2026-12-12": 28847,
-      "2026-12-14": 29392
+      "2026-12-14": 29392,
+      "2026-12-21": 31649
     },
     "arjun988/blender-skills": {
       "2026-12-11": 6740,
@@ -14671,7 +14665,7 @@
       "2026-12-18": 19845,
       "2026-12-19": 20421,
       "2026-12-20": 20886,
-      "2026-12-21": 22661
+      "2026-12-21": 23558
     },
     "antoniaci/blackbird": {
       "2026-12-14": 10857
@@ -14685,7 +14679,8 @@
       "2026-12-14": 12678,
       "2026-12-15": 13620,
       "2026-12-16": 14778,
-      "2026-12-17": 15024
+      "2026-12-17": 15024,
+      "2026-12-21": 15569
     },
     "qbittorrent/qBittorrent": {
       "2026-12-14": 42549
@@ -14731,20 +14726,20 @@
       "2026-12-18": 10876,
       "2026-12-19": 11253,
       "2026-12-20": 11593,
-      "2026-12-21": 11910
+      "2026-12-21": 12337
     },
     "google-gemini/gemini-skills": {
       "2026-12-17": 5861,
       "2026-12-18": 6504,
       "2026-12-19": 7076,
       "2026-12-20": 7416,
-      "2026-12-21": 7526
+      "2026-12-21": 7599
     },
     "Leonxlnx/cinetic": {
       "2026-12-18": 3782,
       "2026-12-19": 5271,
       "2026-12-20": 6539,
-      "2026-12-21": 7750
+      "2026-12-21": 8707
     },
     "unitycatalog/unitycatalog": {
       "2026-12-18": 3901,
@@ -14754,7 +14749,7 @@
       "2026-12-18": 10453,
       "2026-12-19": 11075,
       "2026-12-20": 11563,
-      "2026-12-21": 12084
+      "2026-12-21": 12475
     },
     "NVIDIA/physicsnemo": {
       "2026-12-18": 3771,
@@ -14765,17 +14760,17 @@
       "2026-12-18": 25952,
       "2026-12-19": 27618,
       "2026-12-20": 28940,
-      "2026-12-21": 30187
+      "2026-12-21": 30908
     },
     "google/GNM": {
       "2026-12-19": 2915,
       "2026-12-20": 3928,
-      "2026-12-21": 5178
+      "2026-12-21": 6462
     },
     "HiveForensics-AI/knolo-core": {
       "2026-12-19": 442,
       "2026-12-20": 708,
-      "2026-12-21": 1047
+      "2026-12-21": 1164
     },
     "0x4m4/hexstrike-ai": {
       "2026-12-19": 15719,
@@ -14791,12 +14786,21 @@
     },
     "openhackai/OpenHack": {
       "2026-12-20": 2717,
-      "2026-12-21": 3437
+      "2026-12-21": 3995
     },
     "ZigZagBoi1/V14.00-v14.23-Research": {
       "2026-12-21": 929
+    },
+    "NVIDIA/garak": {
+      "2026-12-21": 11816
+    },
+    "HuskerMinion/techo5": {
+      "2026-12-21": 1688
+    },
+    "deepseek-ai/3FS": {
+      "2026-12-21": 11556
     }
   },
-  "lastUpdated": "2026-12-21 10:15",
-  "generatedAt": "2026-12-21T10:15:13.761996+00:00"
+  "lastUpdated": "2026-12-21 22:26",
+  "generatedAt": "2026-12-21T22:26:07.600727+00:00"
 }

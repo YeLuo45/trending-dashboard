@@ -1,115 +1,115 @@
 {
   "projects": [
     {
+      "name": "affaan-m/ECC",
+      "link": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "totalStars": "326262",
+      "totalForks": "47648",
+      "growth": "+326262",
+      "growthValue": 326262,
+      "rank": 1
+    },
+    {
+      "name": "ZhuLinsen/daily_stock_analysis",
+      "link": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "language": "Python",
+      "totalStars": "78097",
+      "totalForks": "60255",
+      "growth": "+78097",
+      "growthValue": 78097,
+      "rank": 2
+    },
+    {
+      "name": "NVIDIA/garak",
+      "link": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "totalStars": "11816",
+      "totalForks": "1816",
+      "growth": "+11816",
+      "growthValue": 11816,
+      "rank": 3
+    },
+    {
+      "name": "deepseek-ai/3FS",
+      "link": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "totalStars": "11556",
+      "totalForks": "1265",
+      "growth": "+11556",
+      "growthValue": 11556,
+      "rank": 4
+    },
+    {
+      "name": "scenario-labs/skills",
+      "link": "https://github.com/scenario-labs/skills",
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "language": "Python",
+      "totalStars": "5619",
+      "totalForks": "541",
+      "growth": "+5619",
+      "growthValue": 5619,
+      "rank": 5
+    },
+    {
       "name": "google/GNM",
       "link": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
-      "totalStars": "5178",
-      "totalForks": "449",
-      "growth": "+1250",
-      "growthValue": 1250,
-      "rank": 1
+      "totalStars": "6462",
+      "totalForks": "574",
+      "growth": "+2534",
+      "growthValue": 2534,
+      "rank": 6
     },
     {
       "name": "Leonxlnx/cinetic",
       "link": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "totalStars": "7750",
-      "totalForks": "504",
-      "growth": "+1211",
-      "growthValue": 1211,
-      "rank": 2
+      "totalStars": "8707",
+      "totalForks": "565",
+      "growth": "+2168",
+      "growthValue": 2168,
+      "rank": 7
     },
     {
       "name": "debpalash/VoiceStudio",
       "link": "https://github.com/debpalash/VoiceStudio",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
-      "totalStars": "132235",
-      "totalForks": "14874",
-      "growth": "+1080",
-      "growthValue": 1080,
-      "rank": 3
+      "totalStars": "133032",
+      "totalForks": "14956",
+      "growth": "+1877",
+      "growthValue": 1877,
+      "rank": 8
+    },
+    {
+      "name": "HuskerMinion/techo5",
+      "link": "https://github.com/HuskerMinion/techo5",
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "language": "Go",
+      "totalStars": "1688",
+      "totalForks": "225",
+      "growth": "+1688",
+      "growthValue": 1688,
+      "rank": 9
     },
     {
       "name": "openhackai/OpenHack",
       "link": "https://github.com/openhackai/OpenHack",
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
-      "totalStars": "3437",
-      "totalForks": "590",
-      "growth": "+720",
-      "growthValue": 720,
-      "rank": 4
-    },
-    {
-      "name": "google-research/harness2",
-      "link": "https://github.com/google-research/harness2",
-      "description": "",
-      "language": "Python",
-      "totalStars": "31412",
-      "totalForks": "3117",
-      "growth": "+647",
-      "growthValue": 647,
-      "rank": 5
-    },
-    {
-      "name": "fastrepl/anarlog",
-      "link": "https://github.com/fastrepl/anarlog",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "language": "Rust",
-      "totalStars": "12084",
-      "totalForks": "948",
-      "growth": "+521",
-      "growthValue": 521,
-      "rank": 6
-    },
-    {
-      "name": "immich-app/immich",
-      "link": "https://github.com/immich-app/immich",
-      "description": "High performance self-hosted photo and video management solution.",
-      "language": "TypeScript",
-      "totalStars": "123318",
-      "totalForks": "8003",
-      "growth": "+490",
-      "growthValue": 490,
-      "rank": 7
-    },
-    {
-      "name": "sickn33/agentic-awesome-skills",
-      "link": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "totalStars": "53109",
-      "totalForks": "7662",
-      "growth": "+467",
-      "growthValue": 467,
-      "rank": 8
-    },
-    {
-      "name": "ag-ui-protocol/ag-ui",
-      "link": "https://github.com/ag-ui-protocol/ag-ui",
-      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-      "language": "TypeScript",
-      "totalStars": "23603",
-      "totalForks": "2076",
-      "growth": "+350",
-      "growthValue": 350,
-      "rank": 9
-    },
-    {
-      "name": "SnailSploit/Claude-Red",
-      "link": "https://github.com/SnailSploit/Claude-Red",
-      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-      "language": "Python",
-      "totalStars": "13194",
-      "totalForks": "1859",
-      "growth": "+350",
-      "growthValue": 350,
+      "totalStars": "3995",
+      "totalForks": "656",
+      "growth": "+1278",
+      "growthValue": 1278,
       "rank": 10
     }
   ],
-  "lastUpdated": "2026-12-21 10:15"
+  "lastUpdated": "2026-12-21 22:26"
 }
