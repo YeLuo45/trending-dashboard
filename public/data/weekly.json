@@ -1,36 +1,36 @@
 {
   "projects": [
     {
-      "name": "twobirdsfly/Hentai-Park",
-      "link": "https://github.com/twobirdsfly/Hentai-Park",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "language": "TypeScript",
-      "totalStars": "24101",
-      "totalForks": "2356",
-      "growth": "+7144",
-      "growthValue": 7144,
-      "rank": 1
-    },
-    {
       "name": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "totalStars": "355010",
-      "totalForks": "30054",
-      "growth": "+7116",
-      "growthValue": 7116,
-      "rank": 2
+      "totalStars": "355371",
+      "totalForks": "30089",
+      "growth": "+7477",
+      "growthValue": 7477,
+      "rank": 1
     },
     {
       "name": "BitterSecurity/Decepticon",
       "link": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
-      "totalStars": "22198",
-      "totalForks": "3742",
-      "growth": "+7110",
-      "growthValue": 7110,
+      "totalStars": "22547",
+      "totalForks": "3816",
+      "growth": "+7459",
+      "growthValue": 7459,
+      "rank": 2
+    },
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "link": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "totalStars": "24333",
+      "totalForks": "2369",
+      "growth": "+7376",
+      "growthValue": 7376,
       "rank": 3
     },
     {
@@ -38,10 +38,10 @@
       "link": "https://github.com/Ray-lea/Argus",
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "totalStars": "32006",
-      "totalForks": "1063",
-      "growth": "+6054",
-      "growthValue": 6054,
+      "totalStars": "32749",
+      "totalForks": "1087",
+      "growth": "+6797",
+      "growthValue": 6797,
       "rank": 4
     },
     {
@@ -49,100 +49,122 @@
       "link": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "totalStars": "9702",
-      "totalForks": "606",
-      "growth": "+5920",
-      "growthValue": 5920,
+      "totalStars": "10291",
+      "totalForks": "642",
+      "growth": "+6509",
+      "growthValue": 6509,
       "rank": 5
-    },
-    {
-      "name": "magnitudedev/magnitude",
-      "link": "https://github.com/magnitudedev/magnitude",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "language": "Rust",
-      "totalStars": "24068",
-      "totalForks": "2014",
-      "growth": "+3851",
-      "growthValue": 3851,
-      "rank": 6
     },
     {
       "name": "shanraisshan/claude-code-best-practice",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "totalStars": "74964",
-      "totalForks": "7255",
-      "growth": "+3759",
-      "growthValue": 3759,
-      "rank": 7
+      "totalStars": "75144",
+      "totalForks": "7272",
+      "growth": "+3939",
+      "growthValue": 3939,
+      "rank": 6
     },
     {
       "name": "openai/plugins",
       "link": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "totalStars": "12698",
-      "totalForks": "1486",
-      "growth": "+3744",
-      "growthValue": 3744,
-      "rank": 8
-    },
-    {
-      "name": "NousResearch/hermes-agent",
-      "link": "https://github.com/NousResearch/hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "totalStars": "275341",
-      "totalForks": "62991",
-      "growth": "+2605",
-      "growthValue": 2605,
-      "rank": 9
+      "totalStars": "12772",
+      "totalForks": "1493",
+      "growth": "+3818",
+      "growthValue": 3818,
+      "rank": 7
     },
     {
       "name": "fastrepl/anarlog",
       "link": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "totalStars": "12870",
-      "totalForks": "987",
-      "growth": "+2417",
-      "growthValue": 2417,
-      "rank": 10
+      "totalStars": "13158",
+      "totalForks": "1002",
+      "growth": "+2705",
+      "growthValue": 2705,
+      "rank": 8
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "link": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "totalStars": "3753",
+      "totalForks": "408",
+      "growth": "+2174",
+      "growthValue": 2174,
+      "rank": 9
     },
     {
       "name": "horizon-rust/horizon",
       "link": "https://github.com/horizon-rust/horizon",
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
-      "totalStars": "15654",
-      "totalForks": "2625",
-      "growth": "+2034",
-      "growthValue": 2034,
-      "rank": 11
+      "totalStars": "15735",
+      "totalForks": "2629",
+      "growth": "+2115",
+      "growthValue": 2115,
+      "rank": 10
     },
     {
       "name": "google-gemini/gemini-skills",
       "link": "https://github.com/google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "totalStars": "7679",
-      "totalForks": "765",
-      "growth": "+1818",
-      "growthValue": 1818,
+      "totalStars": "7735",
+      "totalForks": "768",
+      "growth": "+1874",
+      "growthValue": 1874,
+      "rank": 11
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "link": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "language": "Python",
+      "totalStars": "42334",
+      "totalForks": "6744",
+      "growth": "+1653",
+      "growthValue": 1653,
       "rank": 12
+    },
+    {
+      "name": "commaai/openpilot",
+      "link": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "totalStars": "66554",
+      "totalForks": "11688",
+      "growth": "+1362",
+      "growthValue": 1362,
+      "rank": 13
+    },
+    {
+      "name": "0x4m4/hexstrike-ai",
+      "link": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "totalStars": "16401",
+      "totalForks": "3356",
+      "growth": "+682",
+      "growthValue": 682,
+      "rank": 14
     },
     {
       "name": "deepseek-ai/3FS",
       "link": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "totalStars": "11864",
-      "totalForks": "1276",
-      "growth": "+308",
-      "growthValue": 308,
-      "rank": 13
+      "totalStars": "12070",
+      "totalForks": "1291",
+      "growth": "+514",
+      "growthValue": 514,
+      "rank": 15
     }
   ],
-  "lastUpdated": "2026-12-22 09:56"
+  "lastUpdated": "2026-12-22 20:43"
 }
