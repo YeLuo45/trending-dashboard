@@ -1,115 +1,115 @@
 {
   "projects": [
     {
-      "name": "twbs/bootstrap",
-      "link": "https://github.com/twbs/bootstrap",
-      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-      "language": "JavaScript",
-      "totalStars": "175341",
-      "totalForks": "78576",
-      "growth": "+175341",
-      "growthValue": 175341,
-      "rank": 1
-    },
-    {
-      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "language": "Python",
-      "totalStars": "167149",
-      "totalForks": "17491",
-      "growth": "+167149",
-      "growthValue": 167149,
-      "rank": 2
-    },
-    {
-      "name": "earendil-works/pi",
-      "link": "https://github.com/earendil-works/pi",
-      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "language": "TypeScript",
-      "totalStars": "128478",
-      "totalForks": "16705",
-      "growth": "+128478",
-      "growthValue": 128478,
-      "rank": 3
-    },
-    {
-      "name": "hacksider/Deep-Live-Cam",
-      "link": "https://github.com/hacksider/Deep-Live-Cam",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "language": "Python",
-      "totalStars": "100557",
-      "totalForks": "14732",
-      "growth": "+100557",
-      "growthValue": 100557,
-      "rank": 4
-    },
-    {
-      "name": "vitejs/vite",
-      "link": "https://github.com/vitejs/vite",
-      "description": "Next generation frontend tooling. It's fast!",
-      "language": "TypeScript",
-      "totalStars": "84742",
-      "totalForks": "9337",
-      "growth": "+84742",
-      "growthValue": 84742,
-      "rank": 5
-    },
-    {
-      "name": "alibaba/open-code-review",
-      "link": "https://github.com/alibaba/open-code-review",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "language": "Go",
-      "totalStars": "59934",
-      "totalForks": "4650",
-      "growth": "+59934",
-      "growthValue": 59934,
-      "rank": 6
-    },
-    {
-      "name": "google/skills",
-      "link": "https://github.com/google/skills",
-      "description": "Agent Skills for Google products and technologies",
-      "language": "Python",
-      "totalStars": "26666",
-      "totalForks": "2230",
-      "growth": "+26666",
-      "growthValue": 26666,
-      "rank": 7
-    },
-    {
       "name": "NVIDIA/NOCA",
       "link": "https://github.com/NVIDIA/NOCA",
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
-      "totalStars": "8318",
-      "totalForks": "750",
-      "growth": "+8318",
-      "growthValue": 8318,
-      "rank": 8
+      "totalStars": "8798",
+      "totalForks": "776",
+      "growth": "+480",
+      "growthValue": 480,
+      "rank": 1
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "link": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "totalStars": "54200",
+      "totalForks": "7774",
+      "growth": "+288",
+      "growthValue": 288,
+      "rank": 2
     },
     {
       "name": "kalil0321/reverse-api-engineer",
       "link": "https://github.com/kalil0321/reverse-api-engineer",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
-      "totalStars": "7578",
-      "totalForks": "772",
-      "growth": "+7578",
-      "growthValue": 7578,
+      "totalStars": "7854",
+      "totalForks": "792",
+      "growth": "+276",
+      "growthValue": 276,
+      "rank": 3
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "totalStars": "167346",
+      "totalForks": "17504",
+      "growth": "+197",
+      "growthValue": 197,
+      "rank": 4
+    },
+    {
+      "name": "google-research/harness2",
+      "link": "https://github.com/google-research/harness2",
+      "description": "",
+      "language": "Python",
+      "totalStars": "32450",
+      "totalForks": "3204",
+      "growth": "+189",
+      "growthValue": 189,
+      "rank": 5
+    },
+    {
+      "name": "openhackai/OpenHack",
+      "link": "https://github.com/openhackai/OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "totalStars": "5014",
+      "totalForks": "782",
+      "growth": "+180",
+      "growthValue": 180,
+      "rank": 6
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "totalStars": "10451",
+      "totalForks": "646",
+      "growth": "+160",
+      "growthValue": 160,
+      "rank": 7
+    },
+    {
+      "name": "google/GNM",
+      "link": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "totalStars": "8222",
+      "totalForks": "737",
+      "growth": "+113",
+      "growthValue": 113,
+      "rank": 8
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "link": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "totalStars": "13269",
+      "totalForks": "1005",
+      "growth": "+111",
+      "growthValue": 111,
       "rank": 9
     },
     {
-      "name": "Jakubantalik/transitions.dev",
-      "link": "https://github.com/Jakubantalik/transitions.dev",
-      "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
-      "language": "HTML",
-      "totalStars": "7387",
-      "totalForks": "354",
-      "growth": "+7387",
-      "growthValue": 7387,
+      "name": "hacksider/Deep-Live-Cam",
+      "link": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "totalStars": "100667",
+      "totalForks": "14734",
+      "growth": "+110",
+      "growthValue": 110,
       "rank": 10
     }
   ],
-  "lastUpdated": "2026-12-22 20:43"
+  "lastUpdated": "2026-12-23 01:08"
 }
