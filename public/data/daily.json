@@ -1,115 +1,115 @@
 {
   "projects": [
     {
+      "name": "storytold/craft-anything",
+      "link": "https://github.com/storytold/craft-anything",
+      "description": "Craft Anything: understand how any software works, and craft your own.",
+      "language": "Rust",
+      "totalStars": "59396",
+      "totalForks": "11422",
+      "growth": "+59396",
+      "growthValue": 59396,
+      "rank": 1
+    },
+    {
+      "name": "stanfordnlp/dspy",
+      "link": "https://github.com/stanfordnlp/dspy",
+      "description": "DSPy: The framework for programming—not prompting—language models",
+      "language": "Python",
+      "totalStars": "40384",
+      "totalForks": "3739",
+      "growth": "+40384",
+      "growthValue": 40384,
+      "rank": 2
+    },
+    {
+      "name": "anefzaoui/misterdownloadmanager",
+      "link": "https://github.com/anefzaoui/misterdownloadmanager",
+      "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+      "language": "Rust",
+      "totalStars": "29618",
+      "totalForks": "2387",
+      "growth": "+29618",
+      "growthValue": 29618,
+      "rank": 3
+    },
+    {
+      "name": "monicahq/monica",
+      "link": "https://github.com/monicahq/monica",
+      "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+      "language": "PHP",
+      "totalStars": "26966",
+      "totalForks": "2748",
+      "growth": "+26966",
+      "growthValue": 26966,
+      "rank": 4
+    },
+    {
       "name": "physicsdolphin/nv-uefi-unlocker",
       "link": "https://github.com/physicsdolphin/nv-uefi-unlocker",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
       "language": "Rust",
-      "totalStars": "10202",
-      "totalForks": "679",
-      "growth": "+860",
-      "growthValue": 860,
-      "rank": 1
+      "totalStars": "11176",
+      "totalForks": "735",
+      "growth": "+1834",
+      "growthValue": 1834,
+      "rank": 5
     },
     {
       "name": "mattpocock/skills",
       "link": "https://github.com/mattpocock/skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "totalStars": "365418",
-      "totalForks": "30886",
-      "growth": "+768",
-      "growthValue": 768,
-      "rank": 2
+      "totalStars": "366056",
+      "totalForks": "30949",
+      "growth": "+1406",
+      "growthValue": 1406,
+      "rank": 6
     },
     {
       "name": "firecrawl/firecrawl",
       "link": "https://github.com/firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "totalStars": "228745",
-      "totalForks": "11946",
-      "growth": "+508",
-      "growthValue": 508,
-      "rank": 3
+      "totalStars": "229240",
+      "totalForks": "11982",
+      "growth": "+1003",
+      "growthValue": 1003,
+      "rank": 7
     },
     {
-      "name": "DavidHDev/react-bits",
-      "link": "https://github.com/DavidHDev/react-bits",
-      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
-      "language": "JavaScript",
-      "totalStars": "57032",
-      "totalForks": "2974",
-      "growth": "+449",
-      "growthValue": 449,
-      "rank": 4
+      "name": "shinyobjectz/raea",
+      "link": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "totalStars": "11038",
+      "totalForks": "766",
+      "growth": "+791",
+      "growthValue": 791,
+      "rank": 8
     },
     {
       "name": "soxoj/maigret",
       "link": "https://github.com/soxoj/maigret",
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
-      "totalStars": "44029",
-      "totalForks": "3645",
-      "growth": "+371",
-      "growthValue": 371,
-      "rank": 5
+      "totalStars": "44410",
+      "totalForks": "3672",
+      "growth": "+752",
+      "growthValue": 752,
+      "rank": 9
     },
     {
       "name": "NVIDIA/SkillEvaluator",
       "link": "https://github.com/NVIDIA/SkillEvaluator",
       "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
       "language": "Python",
-      "totalStars": "6127",
-      "totalForks": "533",
-      "growth": "+350",
-      "growthValue": 350,
-      "rank": 6
-    },
-    {
-      "name": "t8y2/motty",
-      "link": "https://github.com/t8y2/motty",
-      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
-      "language": "Go",
-      "totalStars": "7169",
-      "totalForks": "646",
-      "growth": "+311",
-      "growthValue": 311,
-      "rank": 7
-    },
-    {
-      "name": "huggingface/speech-to-speech",
-      "link": "https://github.com/huggingface/speech-to-speech",
-      "description": "Build voice agents with open-source models",
-      "language": "Python",
-      "totalStars": "14938",
-      "totalForks": "1822",
-      "growth": "+244",
-      "growthValue": 244,
-      "rank": 8
-    },
-    {
-      "name": "KeygraphHQ/shannon",
-      "link": "https://github.com/KeygraphHQ/shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "language": "TypeScript",
-      "totalStars": "56611",
-      "totalForks": "6666",
-      "growth": "+210",
-      "growthValue": 210,
-      "rank": 9
-    },
-    {
-      "name": "unslothai/unsloth",
-      "link": "https://github.com/unslothai/unsloth",
-      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "totalStars": "86747",
-      "totalForks": "8141",
-      "growth": "+206",
-      "growthValue": 206,
+      "totalStars": "6452",
+      "totalForks": "553",
+      "growth": "+675",
+      "growthValue": 675,
       "rank": 10
     }
   ],
-  "lastUpdated": "2027-01-02 10:00"
+  "lastUpdated": "2027-01-02 19:54"
 }
